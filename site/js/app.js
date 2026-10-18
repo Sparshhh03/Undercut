@@ -2,6 +2,7 @@
 // The 3D modules are imported lazily, so the page still works if WebGL or the CDN fails.
 import { createHeroVideo } from './hero-video.js';
 import { initCards } from './cards.js';
+import { createTechText } from './tech-text.js';
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const G = window.gsap && !RM ? window.gsap : null;
 if (window.gsap) gsap.ticker.lagSmoothing(0); // keep animations on real time
@@ -489,9 +490,38 @@ createHeroVideo($('.hero-stage'), HERO_CLIPS, {
   },
 });
 typeTitle();
+
+// Hero wordmark: React Bits' Tech Text (ported in tech-text.js), letters filled red to amber to gold.
+// Hover turns a letter into a dashed outline with a measuring frame; drag a letter or click to kick it.
+const brand = $('#brand-mark');
+if (brand) {
+  brand.querySelector('.brand-fallback')?.remove();
+  createTechText(brand, {
+    text: 'Undercut',
+    fontFamily: '"Sora", system-ui, sans-serif',
+    fontWeight: 800,
+    fontSize: 96,
+    letterSpacing: -0.035,
+    gradient: ['#FF4B3A', '#FF7A33', '#FFC72C'],
+    accentColor: '#FFD27A',
+    reveal: 'letter',
+    dashLength: 4,
+    dashGap: 2,
+    strokeWidth: 1.5,
+    specks: 12,
+    labels: true,
+    selection: true,
+    draggable: true,
+    clickKick: true,
+    sweep: true,
+    speed: 0.8,
+    bounce: 0.4,
+    intro: 'assemble',
+    introDuration: 1.6,
+  });
+}
 fetch('data.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
   DATA = d;
-  $('#intro-season').textContent = d.season;
   renderCatalog();
   const sel = $('#race-select');
   sel.innerHTML = d.races.map(r => `<option value="${r.round}">R${r.round} · ${esc(short(r.name))}${r.status === 'upcoming' ? '  (next)' : ''}</option>`).join('');

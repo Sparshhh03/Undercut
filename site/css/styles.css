@@ -160,6 +160,11 @@ button, select { font: inherit; color: inherit; }
   padding: calc(env(safe-area-inset-top, 0px) + 104px) var(--gutter) 0;
   display: grid; justify-items: center; gap: 14px;
 }
+/* Undercut wordmark (Tech Text canvas); sized so the selection frame and its labels have room above */
+.brand-mark { width: min(560px, 88vw); height: clamp(92px, 13vw, 132px); margin-bottom: -10px; }
+.brand-fallback { display: grid; place-items: center; height: 100%; font-family: var(--f-display); font-weight: 800; font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.035em; background: linear-gradient(90deg, #FF4B3A, #FF7A33, #FFC72C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tech-text { position: relative; touch-action: pan-y; user-select: none; }   /* size comes from the container (.brand-mark) */
+.tech-text-canvas { display: block; width: 100%; height: 100%; }
 .intro h1 { font-size: clamp(2.2rem, 5.6vw, 4.6rem); font-weight: 600; max-width: 16ch; text-shadow: 0 4px 30px rgba(0, 0, 0, .5); }
 .intro h1 .typed { color: var(--ink); }
 .intro h1 .ghost { color: rgba(244, 245, 248, .44); } /* untyped part of the title stays dim on purpose */
