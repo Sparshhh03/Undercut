@@ -162,9 +162,10 @@ button, select { font: inherit; color: inherit; }
 }
 /* Undercut wordmark (Tech Text canvas); sized so the selection frame and its labels have room above */
 .brand-mark { width: min(560px, 88vw); height: clamp(92px, 13vw, 132px); margin-bottom: -10px; }
-.brand-fallback { display: grid; place-items: center; height: 100%; font-family: var(--f-display); font-weight: 800; font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.035em; background: linear-gradient(90deg, #FF4B3A, #FF7A33, #FFC72C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand-fallback { display: grid; place-items: center; height: 100%; font-family: "Unbounded", var(--f-display); font-weight: 800; font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: -.01em; background: linear-gradient(90deg, #4B5058, #8C929B, #CDD1D7, #8C929B, #4B5058); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .tech-text { position: relative; touch-action: pan-y; user-select: none; }   /* size comes from the container (.brand-mark) */
 .tech-text-canvas { display: block; width: 100%; height: 100%; }
+.brand-mark .tech-text-canvas { filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .55)); }   /* gunmetal stays readable over bright clips */
 .intro h1 { font-size: clamp(2.2rem, 5.6vw, 4.6rem); font-weight: 600; max-width: 16ch; text-shadow: 0 4px 30px rgba(0, 0, 0, .5); }
 .intro h1 .typed { color: var(--ink); }
 .intro h1 .ghost { color: rgba(244, 245, 248, .44); } /* untyped part of the title stays dim on purpose */

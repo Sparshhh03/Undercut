@@ -491,19 +491,19 @@ createHeroVideo($('.hero-stage'), HERO_CLIPS, {
 });
 typeTitle();
 
-// Hero wordmark: React Bits' Tech Text (ported in tech-text.js), letters filled red to amber to gold.
+// Hero wordmark: React Bits' Tech Text (ported in tech-text.js) in Unbounded, brushed gunmetal to silver.
 // Hover turns a letter into a dashed outline with a measuring frame; drag a letter or click to kick it.
 const brand = $('#brand-mark');
 if (brand) {
   brand.querySelector('.brand-fallback')?.remove();
   createTechText(brand, {
     text: 'Undercut',
-    fontFamily: '"Sora", system-ui, sans-serif',
+    fontFamily: '"Unbounded", "Sora", system-ui, sans-serif',
     fontWeight: 800,
-    fontSize: 96,
-    letterSpacing: -0.035,
-    gradient: ['#FF4B3A', '#FF7A33', '#FFC72C'],
-    accentColor: '#FFD27A',
+    fontSize: 84,
+    letterSpacing: -0.01,
+    gradient: ['#4B5058', '#8C929B', '#CDD1D7', '#8C929B', '#4B5058'],
+    accentColor: '#FF4B3A',
     reveal: 'letter',
     dashLength: 4,
     dashGap: 2,
