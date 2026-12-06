@@ -50,7 +50,7 @@ const HELMET_PHOTOS = {
   norris: 'media/helmets/norris.webp', piastri: 'media/helmets/piastri.webp', lawson: 'media/helmets/lawson.webp',
   arvid_lindblad: 'media/helmets/lindblad.webp', sainz: 'media/helmets/sainz.webp', albon: 'media/helmets/albon.webp',
   hadjar: 'media/helmets/hadjar.webp', alonso: 'media/helmets/alonso.webp', stroll: 'media/helmets/stroll.webp',
-  bearman: 'media/helmets/bearman.webp', rafael_camara: 'media/helmets/camara.webp', ocon: 'media/helmets/ocon.webp', gasly: 'media/helmets/gasly.webp',
+  bearman: 'media/helmets/bearman.webp', rafael_camara: 'media/helmets/camara.webp', tsunoda: 'media/helmets/tsunoda.webp', ocon: 'media/helmets/ocon.webp', gasly: 'media/helmets/gasly.webp',
   colapinto: 'media/helmets/colapinto.webp', hulkenberg: 'media/helmets/hulkenberg.webp',
   bortoleto: 'media/helmets/bortoleto.webp', perez: 'media/helmets/perez.webp', bottas: 'media/helmets/bottas.webp',
 };
@@ -61,7 +61,7 @@ const CARD_BG = {
   norris: 'media/drivers/norris.webp', piastri: 'media/drivers/piastri.webp', hadjar: 'media/drivers/hadjar.webp',
   alonso: 'media/drivers/alonso.webp', stroll: 'media/drivers/stroll.webp', sainz: 'media/drivers/sainz.webp',
   albon: 'media/drivers/albon.webp', lawson: 'media/drivers/lawson.webp', arvid_lindblad: 'media/drivers/lindblad.webp',
-  perez: 'media/drivers/perez.webp', bottas: 'media/drivers/bottas.webp', bearman: 'media/drivers/bearman.webp', rafael_camara: 'media/drivers/camara.webp',
+  perez: 'media/drivers/perez.webp', bottas: 'media/drivers/bottas.webp', bearman: 'media/drivers/bearman.webp', rafael_camara: 'media/drivers/camara.webp', tsunoda: 'media/drivers/tsunoda.webp',
   ocon: 'media/drivers/ocon.webp', gasly: 'media/drivers/gasly.webp', colapinto: 'media/drivers/colapinto.webp',
   hulkenberg: 'media/drivers/hulkenberg.webp', bortoleto: 'media/drivers/bortoleto.webp',
 };
