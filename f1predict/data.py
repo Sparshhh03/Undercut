@@ -50,6 +50,20 @@ def _cached(season, endpoint, table_key, refresh):
     return races
 
 
+def latest_season(today=None):
+    """The season the site follows: this calendar year once its first qualifying has been run, otherwise
+    last year. So in the off-season (January to the first race weekend) the finished season stays up
+    instead of an empty new one. Falls back to the local cache when the API can't be reached."""
+    import datetime as dt
+    year = (today or dt.date.today()).year
+    try:
+        started = bool(_get(f"{API}/{year}/qualifying.json", {"limit": 1})["RaceTable"]["Races"])
+    except (requests.RequestException, RuntimeError, ValueError, KeyError):
+        path = CACHE / f"qualifying_{year}.json"
+        started = path.exists() and bool(json.loads(path.read_text()))
+    return year if started else year - 1
+
+
 def _quali_seconds(t):
     if not t:
         return None

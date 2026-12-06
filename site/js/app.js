@@ -94,7 +94,7 @@ function renderCatalog() {
   const nx = DATA.races.find(r => r.status === 'upcoming');
   const leader = DATA.standings.drivers[0];
   const lead = DATA.standings.constructors[0];
-  const t = DATA.season_track, mw = t.filter(x => x.model_winner).length;
+  const t = DATA.season_track, mw = t.filter(x => x.model_winner).length, last = t.at(-1);
   const races = Object.values(DATA.backtest.seasons).reduce((a, s) => a + s.races, 0);
   const ico = {
     flag: '<path d="M5 21V4m0 0h11l-2 4 2 4H5" />',
@@ -111,8 +111,10 @@ function renderCatalog() {
       <h3>${title}</h3><p>${body}</p><span class="live">${live}</span>
     </a>`;
   $('#catalog').innerHTML = [
-    nx && card('#race', 'flag', 'Next race prediction', `Who wins ${esc(short(nx.name))}, with the full predicted podium in 3D.`,
-      `<span class="team-dot" style="--tc:${team(nx.rows[0].team)[1]}"></span>${esc(nx.rows[0].code)} tipped · ${pct(nx.rows[0].win)} to win`),
+    nx ? card('#race', 'flag', 'Next race prediction', `Who wins ${esc(short(nx.name))}, with the full predicted podium in 3D.`,
+      `<span class="team-dot" style="--tc:${team(nx.rows[0].team)[1]}"></span>${esc(nx.rows[0].code)} tipped · ${pct(nx.rows[0].win)} to win`)
+      : last && card('#race', 'flag', 'Season finale', `How the model called ${esc(short(last.name))}, the last race of ${DATA.season}.`,
+      `<span class="team-dot" style="--tc:${team(last.winner_team)[1]}"></span>${esc(last.winner)} won · ${last.model_winner ? 'called it' : 'missed it'}`),
     card('#order', 'list', 'Full finishing order', 'All 22 drivers ranked, with win and podium chances and grid moves.', `${nx ? nx.rows.length : 22} drivers ranked`),
     card('#garage', 'car', '3D garage', "Inspect the cars in 3D. Red Bull's 2026 livery is painted in full.", 'Drag to orbit any car'),
     card('#teams', 'trophy', 'Standings & team stats', 'Driver and constructor tables, every finish, wins, poles and retirements.',
@@ -120,7 +122,9 @@ function renderCatalog() {
     card('#season', 'grid', 'Season scorecard', 'How every 2026 prediction played out, round by round.', `${mw} of ${t.length} winners called`),
     card('#accuracy', 'gauge', 'Accuracy lab', 'Back-tests against a grid-order baseline, plus a check that the odds are honest.', `${races} races back-tested`),
   ].filter(Boolean).join('');
-  if (nx) $('#cta-next').textContent = `See the ${short(nx.name)} prediction`;
+  const cta = $('#cta-next');
+  if (nx) cta.textContent = `See the ${short(nx.name)} prediction`;
+  else { cta.textContent = `See how ${DATA.season} was called`; cta.href = '#season'; }
 }
 
 // ---------- race ----------

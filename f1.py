@@ -12,13 +12,13 @@ import datetime as dt
 import numpy as np
 import pandas as pd
 
-from f1predict.data import load_qualifying, load_results, load_schedule
+from f1predict.data import latest_season, load_qualifying, load_results, load_schedule
 from f1predict.features import build_features
 from f1predict.model import F1Predictor, race_metrics
 from f1predict.practice import practice_gap
 
 FIRST_SEASON = 2018
-CURRENT_SEASON = dt.date.today().year
+CURRENT_SEASON = latest_season()   # stays on last season until the new one's first qualifying
 
 
 def load_all():
