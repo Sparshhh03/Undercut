@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:30+00:00",
+ "generated_at": "2026-12-07T08:20+00:00",
  "season": 2026,
  "next_round": null,
  "races": [
@@ -5666,7 +5666,7 @@
      "grid": 3,
      "win": 0.0975,
      "podium": 0.4323,
-     "actual": 5
+     "actual": 4
     },
     {
      "pred": 5,
@@ -5688,7 +5688,7 @@
      "grid": 7,
      "win": 0.0447,
      "podium": 0.2865,
-     "actual": 4
+     "actual": 5
     },
     {
      "pred": 7,
@@ -6732,7 +6732,7 @@
    },
    {
     "pos": 3,
-    "points": 292.0,
+    "points": 294.0,
     "wins": 3,
     "driver": "russell",
     "code": "RUS",
@@ -6919,11 +6919,11 @@
      },
      {
       "round": 23,
-      "pos": 5,
+      "pos": 4,
       "grid": 3,
       "dnf": false,
       "status": "Finished",
-      "points": 10.0
+      "points": 12.0
      }
     ],
     "starts": 23,
@@ -6936,18 +6936,18 @@
      "tier": "gold",
      "stats": {
       "QUA": 96,
-      "PAC": 90,
+      "PAC": 91,
       "RAC": 59,
       "CON": 69,
-      "FRM": 67,
+      "FRM": 68,
       "H2H": 59
      },
      "raw": {
       "avg_quali": 3.3,
-      "avg_finish": 4.5,
+      "avg_finish": 4.4,
       "places_gained": -0.5,
       "finish_rate": 0.87,
-      "points_last5": 10.0,
+      "points_last5": 10.4,
       "h2h": 0.35
      }
     },
@@ -6958,13 +6958,13 @@
       "QUA": 72,
       "PAC": 67,
       "RAC": 60,
-      "CON": 48,
+      "CON": 47,
       "SUC": 50,
       "H2H": 71
      },
      "raw": {
       "avg_quali_share": 0.398,
-      "avg_finish_share": 0.357,
+      "avg_finish_share": 0.356,
       "places_gained": 0.7,
       "finish_rate": 0.87,
       "h2h": 0.56
@@ -6987,7 +6987,7 @@
    },
    {
     "pos": 4,
-    "points": 286.0,
+    "points": 284.0,
     "wins": 3,
     "driver": "norris",
     "code": "NOR",
@@ -7174,11 +7174,11 @@
      },
      {
       "round": 23,
-      "pos": 4,
+      "pos": 5,
       "grid": 7,
       "dnf": false,
       "status": "Finished",
-      "points": 12.0
+      "points": 10.0
      }
     ],
     "starts": 23,
@@ -7192,9 +7192,9 @@
      "stats": {
       "QUA": 92,
       "PAC": 92,
-      "RAC": 76,
+      "RAC": 75,
       "CON": 81,
-      "FRM": 81,
+      "FRM": 80,
       "H2H": 81
      },
      "raw": {
@@ -7202,7 +7202,7 @@
       "avg_finish": 4.1,
       "places_gained": 0.8,
       "finish_rate": 0.83,
-      "points_last5": 15.0,
+      "points_last5": 14.6,
       "h2h": 0.61
      }
     },
@@ -12022,7 +12022,7 @@
   "constructors": [
    {
     "pos": 1,
-    "points": 734.0,
+    "points": 736.0,
     "wins": 13,
     "team": "mercedes",
     "name": "Mercedes",
@@ -12030,7 +12030,7 @@
     "podiums": 27,
     "poles": 14,
     "dnfs": 4,
-    "avg_finish": 3.5476,
+    "avg_finish": 3.5238,
     "best": 1,
     "drivers": [
      "antonelli",
@@ -12056,23 +12056,6 @@
    },
    {
     "pos": 3,
-    "points": 486.0,
-    "wins": 3,
-    "team": "mclaren",
-    "name": "McLaren",
-    "nationality": "British",
-    "podiums": 12,
-    "poles": 4,
-    "dnfs": 7,
-    "avg_finish": 5.1026,
-    "best": 1,
-    "drivers": [
-     "norris",
-     "piastri"
-    ]
-   },
-   {
-    "pos": 4,
     "points": 485.0,
     "wins": 5,
     "team": "red_bull",
@@ -12086,6 +12069,23 @@
     "drivers": [
      "max_verstappen",
      "hadjar"
+    ]
+   },
+   {
+    "pos": 4,
+    "points": 484.0,
+    "wins": 3,
+    "team": "mclaren",
+    "name": "McLaren",
+    "nationality": "British",
+    "podiums": 12,
+    "poles": 4,
+    "dnfs": 7,
+    "avg_finish": 5.1282,
+    "best": 1,
+    "drivers": [
+     "norris",
+     "piastri"
     ]
    },
    {
@@ -12254,15 +12254,15 @@
      "winner_correct": 0.6522,
      "podium_overlap": 0.6377,
      "exact_podium": 0.0435,
-     "spearman": 0.7098,
-     "mae_pos": 3.3281
+     "spearman": 0.7099,
+     "mae_pos": 3.3241
     },
     "grid": {
      "winner_correct": 0.6522,
      "podium_overlap": 0.5942,
      "exact_podium": 0.0435,
-     "spearman": 0.6514,
-     "mae_pos": 3.5336
+     "spearman": 0.6516,
+     "mae_pos": 3.5296
     }
    }
   },
