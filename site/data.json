@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T09:38+00:00",
+ "generated_at": "2026-12-07T00:30+00:00",
  "season": 2026,
- "next_round": 23,
+ "next_round": null,
  "races": [
   {
    "round": 1,
@@ -5621,8 +5621,8 @@
    "country": "UAE",
    "date": "2026-12-06",
    "time": "13:00:00Z",
-   "status": "upcoming",
-   "grid_source": "Qualifying result",
+   "status": "completed",
+   "grid_source": "Official starting grid",
    "rows": [
     {
      "pred": 1,
@@ -5633,7 +5633,7 @@
      "grid": 2,
      "win": 0.3682,
      "podium": 0.6222,
-     "actual": null
+     "actual": 3
     },
     {
      "pred": 2,
@@ -5644,7 +5644,7 @@
      "grid": 4,
      "win": 0.2408,
      "podium": 0.5221,
-     "actual": null
+     "actual": 1
     },
     {
      "pred": 3,
@@ -5655,7 +5655,7 @@
      "grid": 1,
      "win": 0.1521,
      "podium": 0.4489,
-     "actual": null
+     "actual": 8
     },
     {
      "pred": 4,
@@ -5666,7 +5666,7 @@
      "grid": 3,
      "win": 0.0975,
      "podium": 0.4323,
-     "actual": null
+     "actual": 5
     },
     {
      "pred": 5,
@@ -5677,7 +5677,7 @@
      "grid": 6,
      "win": 0.0329,
      "podium": 0.2301,
-     "actual": null
+     "actual": 6
     },
     {
      "pred": 6,
@@ -5688,7 +5688,7 @@
      "grid": 7,
      "win": 0.0447,
      "podium": 0.2865,
-     "actual": null
+     "actual": 4
     },
     {
      "pred": 7,
@@ -5699,7 +5699,7 @@
      "grid": 5,
      "win": 0.0483,
      "podium": 0.266,
-     "actual": null
+     "actual": 2
     },
     {
      "pred": 8,
@@ -5710,7 +5710,7 @@
      "grid": 8,
      "win": 0.0119,
      "podium": 0.1289,
-     "actual": null
+     "actual": 7
     },
     {
      "pred": 9,
@@ -5721,7 +5721,7 @@
      "grid": 9,
      "win": 0.0011,
      "podium": 0.0214,
-     "actual": null
+     "actual": 22
     },
     {
      "pred": 10,
@@ -5732,7 +5732,7 @@
      "grid": 10,
      "win": 0.0011,
      "podium": 0.0126,
-     "actual": null
+     "actual": 13
     },
     {
      "pred": 11,
@@ -5743,7 +5743,7 @@
      "grid": 11,
      "win": 0.0005,
      "podium": 0.0094,
-     "actual": null
+     "actual": 9
     },
     {
      "pred": 12,
@@ -5754,7 +5754,7 @@
      "grid": 13,
      "win": 0.0002,
      "podium": 0.0062,
-     "actual": null
+     "actual": 11
     },
     {
      "pred": 13,
@@ -5765,7 +5765,7 @@
      "grid": 12,
      "win": 0.0003,
      "podium": 0.0058,
-     "actual": null
+     "actual": 12
     },
     {
      "pred": 14,
@@ -5776,7 +5776,7 @@
      "grid": 14,
      "win": 0.0001,
      "podium": 0.0021,
-     "actual": null
+     "actual": 10
     },
     {
      "pred": 15,
@@ -5787,7 +5787,7 @@
      "grid": 16,
      "win": 0.0001,
      "podium": 0.0021,
-     "actual": null
+     "actual": 20
     },
     {
      "pred": 16,
@@ -5798,7 +5798,7 @@
      "grid": 15,
      "win": 0.0,
      "podium": 0.0014,
-     "actual": null
+     "actual": 14
     },
     {
      "pred": 17,
@@ -5809,7 +5809,7 @@
      "grid": 17,
      "win": 0.0,
      "podium": 0.0009,
-     "actual": null
+     "actual": 17
     },
     {
      "pred": 18,
@@ -5820,7 +5820,7 @@
      "grid": 19,
      "win": 0.0,
      "podium": 0.0003,
-     "actual": null
+     "actual": 16
     },
     {
      "pred": 19,
@@ -5831,7 +5831,7 @@
      "grid": 18,
      "win": 0.0,
      "podium": 0.0003,
-     "actual": null
+     "actual": 15
     },
     {
      "pred": 20,
@@ -5842,7 +5842,7 @@
      "grid": 21,
      "win": 0.0,
      "podium": 0.0001,
-     "actual": null
+     "actual": 21
     },
     {
      "pred": 21,
@@ -5853,7 +5853,7 @@
      "grid": 20,
      "win": 0.0,
      "podium": 0.0003,
-     "actual": null
+     "actual": 18
     },
     {
      "pred": 22,
@@ -5864,7 +5864,7 @@
      "grid": 22,
      "win": 0.0,
      "podium": 0.0001,
-     "actual": null
+     "actual": 19
     }
    ]
   }
@@ -6112,6 +6112,17 @@
    "grid_winner": false,
    "model_podium": 1,
    "grid_podium": 2
+  },
+  {
+   "round": 23,
+   "name": "Abu Dhabi Grand Prix",
+   "country": "UAE",
+   "winner": "VER",
+   "winner_team": "red_bull",
+   "model_winner": false,
+   "grid_winner": false,
+   "model_podium": 2,
+   "grid_podium": 1
   }
  ],
  "standings": {
@@ -6203,12 +6214,16 @@
    {
     "round": 22,
     "name": "Qatar Grand Prix"
+   },
+   {
+    "round": 23,
+    "name": "Abu Dhabi Grand Prix"
    }
   ],
   "drivers": [
    {
     "pos": 1,
-    "points": 427.0,
+    "points": 442.0,
     "wins": 10,
     "driver": "antonelli",
     "code": "ANT",
@@ -6392,31 +6407,39 @@
       "dnf": false,
       "status": "Finished",
       "points": 25.0
+     },
+     {
+      "round": 23,
+      "pos": 3,
+      "grid": 2,
+      "dnf": false,
+      "status": "Finished",
+      "points": 15.0
      }
     ],
-    "starts": 22,
-    "podiums": 17,
+    "starts": 23,
+    "podiums": 18,
     "poles": 8,
     "dnfs": 1,
     "best": 1,
     "card": {
-     "ovr": 92,
+     "ovr": 91,
      "tier": "gold",
      "stats": {
       "QUA": 97,
       "PAC": 97,
-      "RAC": 91,
+      "RAC": 86,
       "CON": 78,
-      "FRM": 92,
-      "H2H": 83
+      "FRM": 82,
+      "H2H": 85
      },
      "raw": {
       "avg_quali": 3.1,
       "avg_finish": 2.7,
-      "places_gained": 1.2,
-      "finish_rate": 0.95,
-      "points_last5": 17.4,
-      "h2h": 0.64
+      "places_gained": 1.1,
+      "finish_rate": 0.96,
+      "points_last5": 15.4,
+      "h2h": 0.65
      }
     },
     "career": {
@@ -6425,24 +6448,24 @@
      "stats": {
       "QUA": 81,
       "PAC": 77,
-      "RAC": 69,
-      "CON": 61,
+      "RAC": 68,
+      "CON": 62,
       "SUC": 64,
-      "H2H": 56
+      "H2H": 57
      },
      "raw": {
-      "avg_quali_share": 0.257,
-      "avg_finish_share": 0.227,
+      "avg_quali_share": 0.253,
+      "avg_finish_share": 0.224,
       "places_gained": 0.8,
       "finish_rate": 0.89,
-      "h2h": 0.37
+      "h2h": 0.38
      },
      "facts": {
       "first": 2025,
       "seasons": 2,
-      "starts": 46,
+      "starts": 47,
       "wins": 10,
-      "podiums": 20,
+      "podiums": 21,
       "poles": 8,
       "titles": 0,
       "best_champ": 7,
@@ -6454,8 +6477,8 @@
    },
    {
     "pos": 2,
-    "points": 316.0,
-    "wins": 4,
+    "points": 341.0,
+    "wins": 5,
     "driver": "max_verstappen",
     "code": "VER",
     "name": "Max Verstappen",
@@ -6638,10 +6661,18 @@
       "dnf": false,
       "status": "Finished",
       "points": 12.0
+     },
+     {
+      "round": 23,
+      "pos": 1,
+      "grid": 4,
+      "dnf": false,
+      "status": "Finished",
+      "points": 25.0
      }
     ],
-    "starts": 22,
-    "podiums": 13,
+    "starts": 23,
+    "podiums": 14,
     "poles": 2,
     "dnfs": 4,
     "best": 1,
@@ -6650,19 +6681,19 @@
      "tier": "gold",
      "stats": {
       "QUA": 90,
-      "PAC": 96,
+      "PAC": 97,
       "RAC": 97,
       "CON": 85,
       "FRM": 97,
-      "H2H": 97
+      "H2H": 95
      },
      "raw": {
       "avg_quali": 5.2,
-      "avg_finish": 2.9,
+      "avg_finish": 2.8,
       "places_gained": 3.1,
-      "finish_rate": 0.82,
-      "points_last5": 19.0,
-      "h2h": 0.79
+      "finish_rate": 0.83,
+      "points_last5": 21.0,
+      "h2h": 0.78
      }
     },
     "career": {
@@ -6673,22 +6704,22 @@
       "PAC": 97,
       "RAC": 97,
       "CON": 92,
-      "SUC": 90,
+      "SUC": 91,
       "H2H": 97
      },
      "raw": {
-      "avg_quali_share": 0.189,
+      "avg_quali_share": 0.188,
       "avg_finish_share": 0.119,
       "places_gained": 1.5,
-      "finish_rate": 0.85,
+      "finish_rate": 0.86,
       "h2h": 0.84
      },
      "facts": {
       "first": 2015,
       "seasons": 12,
-      "starts": 255,
-      "wins": 75,
-      "podiums": 140,
+      "starts": 256,
+      "wins": 76,
+      "podiums": 141,
       "poles": 53,
       "titles": 4,
       "best_champ": 1,
@@ -6701,7 +6732,7 @@
    },
    {
     "pos": 3,
-    "points": 282.0,
+    "points": 292.0,
     "wins": 3,
     "driver": "russell",
     "code": "RUS",
@@ -6885,9 +6916,17 @@
       "dnf": false,
       "status": "Finished",
       "points": 18.0
+     },
+     {
+      "round": 23,
+      "pos": 5,
+      "grid": 3,
+      "dnf": false,
+      "status": "Finished",
+      "points": 10.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 9,
     "poles": 6,
     "dnfs": 3,
@@ -6898,18 +6937,18 @@
      "stats": {
       "QUA": 96,
       "PAC": 90,
-      "RAC": 67,
+      "RAC": 59,
       "CON": 69,
-      "FRM": 66,
-      "H2H": 58
+      "FRM": 67,
+      "H2H": 59
      },
      "raw": {
       "avg_quali": 3.3,
-      "avg_finish": 4.4,
-      "places_gained": -0.4,
-      "finish_rate": 0.86,
-      "points_last5": 8.8,
-      "h2h": 0.36
+      "avg_finish": 4.5,
+      "places_gained": -0.5,
+      "finish_rate": 0.87,
+      "points_last5": 10.0,
+      "h2h": 0.35
      }
     },
     "career": {
@@ -6919,21 +6958,21 @@
       "QUA": 72,
       "PAC": 67,
       "RAC": 60,
-      "CON": 47,
+      "CON": 48,
       "SUC": 50,
-      "H2H": 72
+      "H2H": 71
      },
      "raw": {
-      "avg_quali_share": 0.4,
-      "avg_finish_share": 0.358,
+      "avg_quali_share": 0.398,
+      "avg_finish_share": 0.357,
       "places_gained": 0.7,
       "finish_rate": 0.87,
-      "h2h": 0.57
+      "h2h": 0.56
      },
      "facts": {
       "first": 2019,
       "seasons": 8,
-      "starts": 174,
+      "starts": 175,
       "wins": 8,
       "podiums": 33,
       "poles": 12,
@@ -6948,255 +6987,7 @@
    },
    {
     "pos": 4,
-    "points": 275.0,
-    "wins": 1,
-    "driver": "hamilton",
-    "code": "HAM",
-    "name": "Lewis Hamilton",
-    "number": "44",
-    "nationality": "British",
-    "team": "ferrari",
-    "finishes": [
-     {
-      "round": 1,
-      "pos": 4,
-      "grid": 7,
-      "dnf": false,
-      "status": "Finished",
-      "points": 12.0
-     },
-     {
-      "round": 2,
-      "pos": 3,
-      "grid": 3,
-      "dnf": false,
-      "status": "Finished",
-      "points": 15.0
-     },
-     {
-      "round": 3,
-      "pos": 6,
-      "grid": 6,
-      "dnf": false,
-      "status": "Finished",
-      "points": 8.0
-     },
-     {
-      "round": 4,
-      "pos": 6,
-      "grid": 6,
-      "dnf": false,
-      "status": "Finished",
-      "points": 8.0
-     },
-     {
-      "round": 5,
-      "pos": 2,
-      "grid": 5,
-      "dnf": false,
-      "status": "Finished",
-      "points": 18.0
-     },
-     {
-      "round": 6,
-      "pos": 2,
-      "grid": 3,
-      "dnf": false,
-      "status": "Finished",
-      "points": 18.0
-     },
-     {
-      "round": 7,
-      "pos": 1,
-      "grid": 2,
-      "dnf": false,
-      "status": "Finished",
-      "points": 25.0
-     },
-     {
-      "round": 8,
-      "pos": 5,
-      "grid": 3,
-      "dnf": false,
-      "status": "Finished",
-      "points": 10.0
-     },
-     {
-      "round": 9,
-      "pos": 3,
-      "grid": 3,
-      "dnf": false,
-      "status": "Finished",
-      "points": 15.0
-     },
-     {
-      "round": 10,
-      "pos": 4,
-      "grid": 5,
-      "dnf": false,
-      "status": "Finished",
-      "points": 12.0
-     },
-     {
-      "round": 11,
-      "pos": 5,
-      "grid": 5,
-      "dnf": false,
-      "status": "Finished",
-      "points": 10.0
-     },
-     {
-      "round": 12,
-      "pos": 4,
-      "grid": 5,
-      "dnf": false,
-      "status": "Finished",
-      "points": 12.0
-     },
-     {
-      "round": 13,
-      "pos": 6,
-      "grid": 4,
-      "dnf": false,
-      "status": "Finished",
-      "points": 8.0
-     },
-     {
-      "round": 14,
-      "pos": 22,
-      "grid": 4,
-      "dnf": true,
-      "status": "Retired",
-      "points": 0.0
-     },
-     {
-      "round": 15,
-      "pos": 6,
-      "grid": 6,
-      "dnf": false,
-      "status": "Finished",
-      "points": 8.0
-     },
-     {
-      "round": 16,
-      "pos": 3,
-      "grid": 2,
-      "dnf": false,
-      "status": "Finished",
-      "points": 15.0
-     },
-     {
-      "round": 17,
-      "pos": 6,
-      "grid": 3,
-      "dnf": false,
-      "status": "Finished",
-      "points": 8.0
-     },
-     {
-      "round": 18,
-      "pos": 4,
-      "grid": 5,
-      "dnf": false,
-      "status": "Finished",
-      "points": 12.0
-     },
-     {
-      "round": 19,
-      "pos": 2,
-      "grid": 1,
-      "dnf": false,
-      "status": "Finished",
-      "points": 18.0
-     },
-     {
-      "round": 20,
-      "pos": 9,
-      "grid": 20,
-      "dnf": false,
-      "status": "Lapped",
-      "points": 2.0
-     },
-     {
-      "round": 21,
-      "pos": 7,
-      "grid": 11,
-      "dnf": false,
-      "status": "Finished",
-      "points": 6.0
-     },
-     {
-      "round": 22,
-      "pos": 6,
-      "grid": 9,
-      "dnf": false,
-      "status": "Finished",
-      "points": 8.0
-     }
-    ],
-    "starts": 22,
-    "podiums": 7,
-    "poles": 1,
-    "dnfs": 1,
-    "best": 1,
-    "card": {
-     "ovr": 86,
-     "tier": "gold",
-     "stats": {
-      "QUA": 91,
-      "PAC": 90,
-      "RAC": 81,
-      "CON": 95,
-      "FRM": 68,
-      "H2H": 68
-     },
-     "raw": {
-      "avg_quali": 5.0,
-      "avg_finish": 4.5,
-      "places_gained": 1.0,
-      "finish_rate": 0.95,
-      "points_last5": 9.2,
-      "h2h": 0.48
-     }
-    },
-    "career": {
-     "ovr": 92,
-     "tier": "gold",
-     "stats": {
-      "QUA": 97,
-      "PAC": 96,
-      "RAC": 86,
-      "CON": 97,
-      "SUC": 97,
-      "H2H": 70
-     },
-     "raw": {
-      "avg_quali_share": 0.173,
-      "avg_finish_share": 0.139,
-      "places_gained": 1.0,
-      "finish_rate": 0.91,
-      "h2h": 0.55
-     },
-     "facts": {
-      "first": 2007,
-      "seasons": 20,
-      "starts": 402,
-      "wins": 106,
-      "podiums": 209,
-      "poles": 108,
-      "titles": 7,
-      "best_champ": 1,
-      "teams": [
-       "mclaren",
-       "mercedes",
-       "ferrari"
-      ]
-     }
-    }
-   },
-   {
-    "pos": 5,
-    "points": 274.0,
+    "points": 286.0,
     "wins": 3,
     "driver": "norris",
     "code": "NOR",
@@ -7380,35 +7171,43 @@
       "dnf": false,
       "status": "Finished",
       "points": 10.0
+     },
+     {
+      "round": 23,
+      "pos": 4,
+      "grid": 7,
+      "dnf": false,
+      "status": "Finished",
+      "points": 12.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 7,
     "poles": 4,
     "dnfs": 4,
     "best": 1,
     "card": {
-     "ovr": 89,
+     "ovr": 88,
      "tier": "gold",
      "stats": {
       "QUA": 92,
       "PAC": 92,
-      "RAC": 80,
-      "CON": 80,
-      "FRM": 84,
-      "H2H": 83
+      "RAC": 76,
+      "CON": 81,
+      "FRM": 81,
+      "H2H": 81
      },
      "raw": {
       "avg_quali": 4.7,
       "avg_finish": 4.1,
-      "places_gained": 0.7,
-      "finish_rate": 0.82,
-      "points_last5": 14.6,
-      "h2h": 0.64
+      "places_gained": 0.8,
+      "finish_rate": 0.83,
+      "points_last5": 15.0,
+      "h2h": 0.61
      }
     },
     "career": {
-     "ovr": 79,
+     "ovr": 78,
      "tier": "silver",
      "stats": {
       "QUA": 84,
@@ -7416,19 +7215,19 @@
       "RAC": 62,
       "CON": 74,
       "SUC": 58,
-      "H2H": 76
+      "H2H": 75
      },
      "raw": {
       "avg_quali_share": 0.277,
       "avg_finish_share": 0.259,
       "places_gained": 0.2,
       "finish_rate": 0.9,
-      "h2h": 0.62
+      "h2h": 0.61
      },
      "facts": {
       "first": 2019,
       "seasons": 8,
-      "starts": 174,
+      "starts": 175,
       "wins": 14,
       "podiums": 51,
       "poles": 20,
@@ -7441,8 +7240,264 @@
     }
    },
    {
+    "pos": 5,
+    "points": 283.0,
+    "wins": 1,
+    "driver": "hamilton",
+    "code": "HAM",
+    "name": "Lewis Hamilton",
+    "number": "44",
+    "nationality": "British",
+    "team": "ferrari",
+    "finishes": [
+     {
+      "round": 1,
+      "pos": 4,
+      "grid": 7,
+      "dnf": false,
+      "status": "Finished",
+      "points": 12.0
+     },
+     {
+      "round": 2,
+      "pos": 3,
+      "grid": 3,
+      "dnf": false,
+      "status": "Finished",
+      "points": 15.0
+     },
+     {
+      "round": 3,
+      "pos": 6,
+      "grid": 6,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     },
+     {
+      "round": 4,
+      "pos": 6,
+      "grid": 6,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     },
+     {
+      "round": 5,
+      "pos": 2,
+      "grid": 5,
+      "dnf": false,
+      "status": "Finished",
+      "points": 18.0
+     },
+     {
+      "round": 6,
+      "pos": 2,
+      "grid": 3,
+      "dnf": false,
+      "status": "Finished",
+      "points": 18.0
+     },
+     {
+      "round": 7,
+      "pos": 1,
+      "grid": 2,
+      "dnf": false,
+      "status": "Finished",
+      "points": 25.0
+     },
+     {
+      "round": 8,
+      "pos": 5,
+      "grid": 3,
+      "dnf": false,
+      "status": "Finished",
+      "points": 10.0
+     },
+     {
+      "round": 9,
+      "pos": 3,
+      "grid": 3,
+      "dnf": false,
+      "status": "Finished",
+      "points": 15.0
+     },
+     {
+      "round": 10,
+      "pos": 4,
+      "grid": 5,
+      "dnf": false,
+      "status": "Finished",
+      "points": 12.0
+     },
+     {
+      "round": 11,
+      "pos": 5,
+      "grid": 5,
+      "dnf": false,
+      "status": "Finished",
+      "points": 10.0
+     },
+     {
+      "round": 12,
+      "pos": 4,
+      "grid": 5,
+      "dnf": false,
+      "status": "Finished",
+      "points": 12.0
+     },
+     {
+      "round": 13,
+      "pos": 6,
+      "grid": 4,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     },
+     {
+      "round": 14,
+      "pos": 22,
+      "grid": 4,
+      "dnf": true,
+      "status": "Retired",
+      "points": 0.0
+     },
+     {
+      "round": 15,
+      "pos": 6,
+      "grid": 6,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     },
+     {
+      "round": 16,
+      "pos": 3,
+      "grid": 2,
+      "dnf": false,
+      "status": "Finished",
+      "points": 15.0
+     },
+     {
+      "round": 17,
+      "pos": 6,
+      "grid": 3,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     },
+     {
+      "round": 18,
+      "pos": 4,
+      "grid": 5,
+      "dnf": false,
+      "status": "Finished",
+      "points": 12.0
+     },
+     {
+      "round": 19,
+      "pos": 2,
+      "grid": 1,
+      "dnf": false,
+      "status": "Finished",
+      "points": 18.0
+     },
+     {
+      "round": 20,
+      "pos": 9,
+      "grid": 20,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 2.0
+     },
+     {
+      "round": 21,
+      "pos": 7,
+      "grid": 11,
+      "dnf": false,
+      "status": "Finished",
+      "points": 6.0
+     },
+     {
+      "round": 22,
+      "pos": 6,
+      "grid": 9,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     },
+     {
+      "round": 23,
+      "pos": 6,
+      "grid": 6,
+      "dnf": false,
+      "status": "Finished",
+      "points": 8.0
+     }
+    ],
+    "starts": 23,
+    "podiums": 7,
+    "poles": 1,
+    "dnfs": 1,
+    "best": 1,
+    "card": {
+     "ovr": 86,
+     "tier": "gold",
+     "stats": {
+      "QUA": 91,
+      "PAC": 90,
+      "RAC": 75,
+      "CON": 95,
+      "FRM": 63,
+      "H2H": 72
+     },
+     "raw": {
+      "avg_quali": 5.0,
+      "avg_finish": 4.5,
+      "places_gained": 0.9,
+      "finish_rate": 0.96,
+      "points_last5": 8.4,
+      "h2h": 0.5
+     }
+    },
+    "career": {
+     "ovr": 92,
+     "tier": "gold",
+     "stats": {
+      "QUA": 97,
+      "PAC": 96,
+      "RAC": 85,
+      "CON": 97,
+      "SUC": 97,
+      "H2H": 71
+     },
+     "raw": {
+      "avg_quali_share": 0.173,
+      "avg_finish_share": 0.139,
+      "places_gained": 1.0,
+      "finish_rate": 0.91,
+      "h2h": 0.55
+     },
+     "facts": {
+      "first": 2007,
+      "seasons": 20,
+      "starts": 403,
+      "wins": 106,
+      "podiums": 209,
+      "poles": 108,
+      "titles": 7,
+      "best_champ": 1,
+      "teams": [
+       "mclaren",
+       "mercedes",
+       "ferrari"
+      ]
+     }
+    }
+   },
+   {
     "pos": 6,
-    "points": 256.0,
+    "points": 262.0,
     "wins": 1,
     "driver": "leclerc",
     "code": "LEC",
@@ -7626,31 +7681,39 @@
       "dnf": false,
       "status": "Finished",
       "points": 6.0
+     },
+     {
+      "round": 23,
+      "pos": 7,
+      "grid": 8,
+      "dnf": false,
+      "status": "Finished",
+      "points": 6.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 6,
     "poles": 0,
     "dnfs": 3,
     "best": 1,
     "card": {
-     "ovr": 85,
+     "ovr": 84,
      "tier": "gold",
      "stats": {
       "QUA": 91,
-      "PAC": 90,
-      "RAC": 79,
+      "PAC": 89,
+      "RAC": 74,
       "CON": 80,
-      "FRM": 65,
-      "H2H": 73
+      "FRM": 56,
+      "H2H": 72
      },
      "raw": {
       "avg_quali": 4.8,
-      "avg_finish": 4.6,
+      "avg_finish": 4.7,
       "places_gained": 0.2,
-      "finish_rate": 0.86,
-      "points_last5": 8.2,
-      "h2h": 0.52
+      "finish_rate": 0.87,
+      "points_last5": 5.8,
+      "h2h": 0.5
      }
     },
     "career": {
@@ -7659,7 +7722,7 @@
      "stats": {
       "QUA": 87,
       "PAC": 83,
-      "RAC": 66,
+      "RAC": 65,
       "CON": 78,
       "SUC": 53,
       "H2H": 78
@@ -7667,14 +7730,14 @@
      "raw": {
       "avg_quali_share": 0.258,
       "avg_finish_share": 0.222,
-      "places_gained": 0.6,
+      "places_gained": 0.7,
       "finish_rate": 0.85,
       "h2h": 0.64
      },
      "facts": {
       "first": 2018,
       "seasons": 9,
-      "starts": 195,
+      "starts": 196,
       "wins": 9,
       "podiums": 56,
       "poles": 24,
@@ -7689,7 +7752,7 @@
    },
    {
     "pos": 7,
-    "points": 182.0,
+    "points": 200.0,
     "wins": 0,
     "driver": "piastri",
     "code": "PIA",
@@ -7873,10 +7936,18 @@
       "dnf": false,
       "status": "Finished",
       "points": 15.0
+     },
+     {
+      "round": 23,
+      "pos": 2,
+      "grid": 5,
+      "dnf": false,
+      "status": "Finished",
+      "points": 18.0
      }
     ],
-    "starts": 22,
-    "podiums": 4,
+    "starts": 23,
+    "podiums": 5,
     "poles": 0,
     "dnfs": 3,
     "best": 2,
@@ -7885,19 +7956,19 @@
      "tier": "gold",
      "stats": {
       "QUA": 87,
-      "PAC": 83,
-      "RAC": 78,
-      "CON": 67,
-      "FRM": 66,
-      "H2H": 58
+      "PAC": 84,
+      "RAC": 75,
+      "CON": 65,
+      "FRM": 70,
+      "H2H": 62
      },
      "raw": {
       "avg_quali": 6.2,
-      "avg_finish": 6.3,
-      "places_gained": 0.6,
-      "finish_rate": 0.86,
-      "points_last5": 8.8,
-      "h2h": 0.36
+      "avg_finish": 6.1,
+      "places_gained": 0.7,
+      "finish_rate": 0.87,
+      "points_last5": 11.2,
+      "h2h": 0.39
      }
     },
     "career": {
@@ -7906,24 +7977,24 @@
      "stats": {
       "QUA": 84,
       "PAC": 78,
-      "RAC": 65,
+      "RAC": 66,
       "CON": 76,
       "SUC": 57,
       "H2H": 52
      },
      "raw": {
       "avg_quali_share": 0.26,
-      "avg_finish_share": 0.247,
-      "places_gained": 0.1,
+      "avg_finish_share": 0.244,
+      "places_gained": 0.2,
       "finish_rate": 0.91,
-      "h2h": 0.33
+      "h2h": 0.34
      },
      "facts": {
       "first": 2023,
       "seasons": 4,
-      "starts": 92,
+      "starts": 93,
       "wins": 9,
-      "podiums": 30,
+      "podiums": 31,
       "poles": 6,
       "titles": 0,
       "best_champ": 3,
@@ -7935,7 +8006,7 @@
    },
    {
     "pos": 8,
-    "points": 126.0,
+    "points": 130.0,
     "wins": 0,
     "driver": "hadjar",
     "code": "HAD",
@@ -8095,9 +8166,17 @@
       "dnf": false,
       "status": "Finished",
       "points": 4.0
+     },
+     {
+      "round": 23,
+      "pos": 8,
+      "grid": 1,
+      "dnf": false,
+      "status": "Finished",
+      "points": 4.0
      }
     ],
-    "starts": 19,
+    "starts": 20,
     "podiums": 3,
     "poles": 1,
     "dnfs": 2,
@@ -8108,18 +8187,18 @@
      "stats": {
       "QUA": 83,
       "PAC": 81,
-      "RAC": 77,
+      "RAC": 68,
       "CON": 72,
-      "FRM": 57,
-      "H2H": 45
+      "FRM": 54,
+      "H2H": 49
      },
      "raw": {
       "avg_quali": 7.4,
-      "avg_finish": 6.8,
-      "places_gained": 1.1,
-      "finish_rate": 0.89,
-      "points_last5": 5.8,
-      "h2h": 0.22
+      "avg_finish": 6.9,
+      "places_gained": 0.7,
+      "finish_rate": 0.9,
+      "points_last5": 5.0,
+      "h2h": 0.23
      }
     },
     "career": {
@@ -8128,25 +8207,25 @@
      "stats": {
       "QUA": 71,
       "PAC": 60,
-      "RAC": 49,
-      "CON": 69,
+      "RAC": 48,
+      "CON": 70,
       "SUC": 45,
-      "H2H": 63
+      "H2H": 64
      },
      "raw": {
-      "avg_quali_share": 0.397,
-      "avg_finish_share": 0.411,
-      "places_gained": -0.1,
-      "finish_rate": 0.88,
+      "avg_quali_share": 0.388,
+      "avg_finish_share": 0.409,
+      "places_gained": -0.3,
+      "finish_rate": 0.89,
       "h2h": 0.48
      },
      "facts": {
       "first": 2025,
       "seasons": 2,
-      "starts": 43,
+      "starts": 44,
       "wins": 0,
       "podiums": 4,
-      "poles": 0,
+      "poles": 1,
       "titles": 0,
       "best_champ": 12,
       "teams": [
@@ -8342,30 +8421,38 @@
       "dnf": false,
       "status": "Lapped",
       "points": 2.0
+     },
+     {
+      "round": 23,
+      "pos": 13,
+      "grid": 10,
+      "dnf": false,
+      "status": "Finished",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 1,
     "best": 5,
     "card": {
-     "ovr": 78,
+     "ovr": 77,
      "tier": "silver",
      "stats": {
       "QUA": 72,
-      "PAC": 74,
-      "RAC": 77,
-      "CON": 84,
-      "FRM": 50,
+      "PAC": 73,
+      "RAC": 70,
+      "CON": 82,
+      "FRM": 48,
       "H2H": 79
      },
      "raw": {
       "avg_quali": 10.7,
-      "avg_finish": 8.7,
-      "places_gained": 2.0,
-      "finish_rate": 0.95,
-      "points_last5": 3.2,
+      "avg_finish": 8.9,
+      "places_gained": 1.7,
+      "finish_rate": 0.96,
+      "points_last5": 2.8,
       "h2h": 0.59
      }
     },
@@ -8375,22 +8462,22 @@
      "stats": {
       "QUA": 58,
       "PAC": 53,
-      "RAC": 53,
-      "CON": 77,
+      "RAC": 52,
+      "CON": 78,
       "SUC": 42,
       "H2H": 58
      },
      "raw": {
-      "avg_quali_share": 0.56,
-      "avg_finish_share": 0.484,
-      "places_gained": 1.0,
+      "avg_quali_share": 0.558,
+      "avg_finish_share": 0.486,
+      "places_gained": 0.9,
       "finish_rate": 0.88,
-      "h2h": 0.4
+      "h2h": 0.41
      },
      "facts": {
       "first": 2023,
       "seasons": 4,
-      "starts": 57,
+      "starts": 58,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -8406,7 +8493,7 @@
    },
    {
     "pos": 10,
-    "points": 52.0,
+    "points": 54.0,
     "wins": 0,
     "driver": "gasly",
     "code": "GAS",
@@ -8590,9 +8677,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 9,
+      "grid": 11,
+      "dnf": false,
+      "status": "Finished",
+      "points": 2.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 1,
     "dnfs": 2,
@@ -8603,30 +8698,30 @@
      "stats": {
       "QUA": 73,
       "PAC": 68,
-      "RAC": 66,
+      "RAC": 59,
       "CON": 71,
       "FRM": 47,
-      "H2H": 85
+      "H2H": 86
      },
      "raw": {
       "avg_quali": 10.5,
       "avg_finish": 10.3,
-      "places_gained": 0.1,
+      "places_gained": 0.2,
       "finish_rate": 0.91,
-      "points_last5": 2.2,
-      "h2h": 0.66
+      "points_last5": 2.4,
+      "h2h": 0.67
      }
     },
     "career": {
-     "ovr": 66,
+     "ovr": 67,
      "tier": "bronze",
      "stats": {
       "QUA": 58,
-      "PAC": 50,
+      "PAC": 51,
       "RAC": 53,
-      "CON": 69,
+      "CON": 70,
       "SUC": 41,
-      "H2H": 73
+      "H2H": 74
      },
      "raw": {
       "avg_quali_share": 0.538,
@@ -8638,7 +8733,7 @@
      "facts": {
       "first": 2017,
       "seasons": 10,
-      "starts": 200,
+      "starts": 201,
       "wins": 1,
       "podiums": 5,
       "poles": 1,
@@ -8839,12 +8934,20 @@
       "dnf": true,
       "status": "Retired",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 22,
+      "grid": 9,
+      "dnf": true,
+      "status": "Retired",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
-    "dnfs": 4,
+    "dnfs": 5,
     "best": 6,
     "card": {
      "ovr": 73,
@@ -8852,16 +8955,16 @@
      "stats": {
       "QUA": 72,
       "PAC": 68,
-      "RAC": 74,
-      "CON": 75,
+      "RAC": 68,
+      "CON": 71,
       "FRM": 40,
-      "H2H": 62
+      "H2H": 64
      },
      "raw": {
       "avg_quali": 10.7,
       "avg_finish": 10.2,
       "places_gained": 1.9,
-      "finish_rate": 0.82,
+      "finish_rate": 0.78,
       "points_last5": 0.0,
       "h2h": 0.41
      }
@@ -8873,21 +8976,21 @@
       "QUA": 66,
       "PAC": 59,
       "RAC": 62,
-      "CON": 84,
+      "CON": 81,
       "SUC": 45,
-      "H2H": 59
+      "H2H": 60
      },
      "raw": {
-      "avg_quali_share": 0.465,
+      "avg_quali_share": 0.462,
       "avg_finish_share": 0.437,
       "places_gained": 1.9,
-      "finish_rate": 0.82,
+      "finish_rate": 0.78,
       "h2h": 0.41
      },
      "facts": {
       "first": 2026,
       "seasons": 1,
-      "starts": 22,
+      "starts": 23,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -9085,9 +9188,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 11,
+      "grid": 13,
+      "dnf": false,
+      "status": "Finished",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 3,
@@ -9098,18 +9209,18 @@
      "stats": {
       "QUA": 64,
       "PAC": 64,
-      "RAC": 73,
-      "CON": 68,
-      "FRM": 45,
-      "H2H": 56
+      "RAC": 66,
+      "CON": 67,
+      "FRM": 44,
+      "H2H": 57
      },
      "raw": {
       "avg_quali": 13.0,
-      "avg_finish": 11.4,
-      "places_gained": 1.5,
-      "finish_rate": 0.86,
+      "avg_finish": 11.3,
+      "places_gained": 1.6,
+      "finish_rate": 0.87,
       "points_last5": 1.6,
-      "h2h": 0.34
+      "h2h": 0.33
      }
     },
     "career": {
@@ -9117,23 +9228,23 @@
      "tier": "bronze",
      "stats": {
       "QUA": 47,
-      "PAC": 41,
+      "PAC": 42,
       "RAC": 52,
       "CON": 74,
       "SUC": 43,
       "H2H": 54
      },
      "raw": {
-      "avg_quali_share": 0.71,
-      "avg_finish_share": 0.617,
+      "avg_quali_share": 0.707,
+      "avg_finish_share": 0.613,
       "places_gained": 1.4,
       "finish_rate": 0.86,
-      "h2h": 0.35
+      "h2h": 0.34
      },
      "facts": {
       "first": 2024,
       "seasons": 3,
-      "starts": 49,
+      "starts": 50,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -9148,7 +9259,7 @@
    },
    {
     "pos": 13,
-    "points": 23.0,
+    "points": 24.0,
     "wins": 0,
     "driver": "bearman",
     "code": "BEA",
@@ -9332,9 +9443,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 10,
+      "grid": 14,
+      "dnf": false,
+      "status": "Finished",
+      "points": 1.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 6,
@@ -9345,18 +9464,18 @@
      "stats": {
       "QUA": 59,
       "PAC": 60,
-      "RAC": 68,
+      "RAC": 62,
       "CON": 52,
-      "FRM": 40,
-      "H2H": 87
+      "FRM": 41,
+      "H2H": 88
      },
      "raw": {
       "avg_quali": 14.5,
-      "avg_finish": 12.4,
-      "places_gained": 1.1,
-      "finish_rate": 0.73,
-      "points_last5": 0.0,
-      "h2h": 0.68
+      "avg_finish": 12.3,
+      "places_gained": 1.2,
+      "finish_rate": 0.74,
+      "points_last5": 0.2,
+      "h2h": 0.7
      }
     },
     "career": {
@@ -9365,22 +9484,22 @@
      "stats": {
       "QUA": 51,
       "PAC": 50,
-      "RAC": 65,
-      "CON": 76,
+      "RAC": 66,
+      "CON": 77,
       "SUC": 43,
       "H2H": 73
      },
      "raw": {
       "avg_quali_share": 0.656,
-      "avg_finish_share": 0.522,
-      "places_gained": 2.4,
+      "avg_finish_share": 0.519,
+      "places_gained": 2.5,
       "finish_rate": 0.82,
-      "h2h": 0.62
+      "h2h": 0.63
      },
      "facts": {
       "first": 2024,
       "seasons": 3,
-      "starts": 49,
+      "starts": 50,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -9579,21 +9698,29 @@
       "dnf": false,
       "status": "Lapped",
       "points": 1.0
+     },
+     {
+      "round": 23,
+      "pos": 20,
+      "grid": 16,
+      "dnf": true,
+      "status": "Retired",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
-    "dnfs": 2,
+    "dnfs": 3,
     "best": 8,
     "card": {
-     "ovr": 72,
+     "ovr": 71,
      "tier": "silver",
      "stats": {
       "QUA": 63,
       "PAC": 62,
-      "RAC": 70,
-      "CON": 82,
+      "RAC": 63,
+      "CON": 77,
       "FRM": 43,
       "H2H": 66
      },
@@ -9601,33 +9728,33 @@
       "avg_quali": 13.4,
       "avg_finish": 11.8,
       "places_gained": 1.4,
-      "finish_rate": 0.91,
+      "finish_rate": 0.87,
       "points_last5": 1.0,
-      "h2h": 0.45
+      "h2h": 0.43
      }
     },
     "career": {
-     "ovr": 65,
+     "ovr": 64,
      "tier": "bronze",
      "stats": {
       "QUA": 53,
       "PAC": 45,
       "RAC": 47,
-      "CON": 76,
+      "CON": 74,
       "SUC": 43,
-      "H2H": 63
+      "H2H": 62
      },
      "raw": {
-      "avg_quali_share": 0.636,
+      "avg_quali_share": 0.638,
       "avg_finish_share": 0.58,
       "places_gained": 0.9,
-      "finish_rate": 0.85,
-      "h2h": 0.47
+      "finish_rate": 0.83,
+      "h2h": 0.46
      },
      "facts": {
       "first": 2025,
       "seasons": 2,
-      "starts": 46,
+      "starts": 47,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -9826,9 +9953,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 12,
+      "grid": 12,
+      "dnf": false,
+      "status": "Finished",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 4,
@@ -9839,18 +9974,18 @@
      "stats": {
       "QUA": 67,
       "PAC": 65,
-      "RAC": 69,
-      "CON": 89,
+      "RAC": 62,
+      "CON": 90,
       "FRM": 41,
-      "H2H": 75
+      "H2H": 77
      },
      "raw": {
       "avg_quali": 12.2,
       "avg_finish": 11.1,
-      "places_gained": 0.9,
-      "finish_rate": 0.82,
+      "places_gained": 0.8,
+      "finish_rate": 0.83,
       "points_last5": 0.2,
-      "h2h": 0.55
+      "h2h": 0.57
      }
     },
     "career": {
@@ -9860,7 +9995,7 @@
       "QUA": 61,
       "PAC": 54,
       "RAC": 54,
-      "CON": 70,
+      "CON": 71,
       "SUC": 40,
       "H2H": 67
      },
@@ -9869,12 +10004,12 @@
       "avg_finish_share": 0.46,
       "places_gained": 0.9,
       "finish_rate": 0.8,
-      "h2h": 0.51
+      "h2h": 0.52
      },
      "facts": {
       "first": 2010,
       "seasons": 15,
-      "starts": 276,
+      "starts": 277,
       "wins": 0,
       "podiums": 1,
       "poles": 1,
@@ -10079,9 +10214,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 14,
+      "grid": 15,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 3,
@@ -10092,34 +10235,34 @@
      "stats": {
       "QUA": 57,
       "PAC": 54,
-      "RAC": 69,
+      "RAC": 63,
       "CON": 65,
       "FRM": 42,
-      "H2H": 89
+      "H2H": 90
      },
      "raw": {
       "avg_quali": 15.2,
       "avg_finish": 13.8,
       "places_gained": 1.9,
-      "finish_rate": 0.86,
+      "finish_rate": 0.87,
       "points_last5": 0.8,
-      "h2h": 0.7
+      "h2h": 0.71
      }
     },
     "career": {
-     "ovr": 71,
+     "ovr": 70,
      "tier": "silver",
      "stats": {
       "QUA": 70,
-      "PAC": 67,
-      "RAC": 64,
+      "PAC": 66,
+      "RAC": 63,
       "CON": 65,
       "SUC": 45,
       "H2H": 62
      },
      "raw": {
-      "avg_quali_share": 0.427,
-      "avg_finish_share": 0.36,
+      "avg_quali_share": 0.428,
+      "avg_finish_share": 0.362,
       "places_gained": 1.2,
       "finish_rate": 0.81,
       "h2h": 0.46
@@ -10127,7 +10270,7 @@
      "facts": {
       "first": 2015,
       "seasons": 12,
-      "starts": 254,
+      "starts": 255,
       "wins": 4,
       "podiums": 29,
       "poles": 5,
@@ -10310,10 +10453,10 @@
      "stats": {
       "QUA": 57,
       "PAC": 57,
-      "RAC": 71,
-      "CON": 85,
+      "RAC": 64,
+      "CON": 84,
       "FRM": 40,
-      "H2H": 56
+      "H2H": 58
      },
      "raw": {
       "avg_quali": 15.3,
@@ -10547,9 +10690,17 @@
       "dnf": true,
       "status": "Retired",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 16,
+      "grid": 19,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 9,
@@ -10560,18 +10711,18 @@
      "stats": {
       "QUA": 47,
       "PAC": 51,
-      "RAC": 75,
+      "RAC": 69,
       "CON": 40,
       "FRM": 40,
       "H2H": 97
      },
      "raw": {
       "avg_quali": 18.2,
-      "avg_finish": 14.6,
+      "avg_finish": 14.7,
       "places_gained": 2.8,
-      "finish_rate": 0.59,
+      "finish_rate": 0.61,
       "points_last5": 0.0,
-      "h2h": 0.79
+      "h2h": 0.8
      }
     },
     "career": {
@@ -10580,14 +10731,14 @@
      "stats": {
       "QUA": 73,
       "PAC": 76,
-      "RAC": 86,
-      "CON": 51,
+      "RAC": 85,
+      "CON": 52,
       "SUC": 59,
       "H2H": 84
      },
      "raw": {
-      "avg_quali_share": 0.393,
-      "avg_finish_share": 0.29,
+      "avg_quali_share": 0.394,
+      "avg_finish_share": 0.291,
       "places_gained": 1.7,
       "finish_rate": 0.79,
       "h2h": 0.69
@@ -10595,7 +10746,7 @@
      "facts": {
       "first": 2001,
       "seasons": 23,
-      "starts": 450,
+      "starts": 451,
       "wins": 32,
       "podiums": 106,
       "poles": 23,
@@ -10798,9 +10949,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 17,
+      "grid": 17,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 8,
@@ -10811,18 +10970,18 @@
      "stats": {
       "QUA": 53,
       "PAC": 50,
-      "RAC": 67,
+      "RAC": 59,
       "CON": 48,
       "FRM": 40,
-      "H2H": 52
+      "H2H": 54
      },
      "raw": {
       "avg_quali": 16.5,
-      "avg_finish": 14.9,
-      "places_gained": 1.0,
-      "finish_rate": 0.64,
+      "avg_finish": 15.1,
+      "places_gained": 0.9,
+      "finish_rate": 0.65,
       "points_last5": 0.0,
-      "h2h": 0.3
+      "h2h": 0.29
      }
     },
     "career": {
@@ -10834,19 +10993,19 @@
       "RAC": 61,
       "CON": 62,
       "SUC": 41,
-      "H2H": 54
+      "H2H": 53
      },
      "raw": {
-      "avg_quali_share": 0.606,
-      "avg_finish_share": 0.514,
+      "avg_quali_share": 0.607,
+      "avg_finish_share": 0.516,
       "places_gained": 1.6,
-      "finish_rate": 0.79,
-      "h2h": 0.37
+      "finish_rate": 0.8,
+      "h2h": 0.36
      },
      "facts": {
       "first": 2019,
       "seasons": 7,
-      "starts": 151,
+      "starts": 152,
       "wins": 0,
       "podiums": 2,
       "poles": 0,
@@ -10907,10 +11066,10 @@
      "stats": {
       "QUA": 59,
       "PAC": 63,
-      "RAC": 78,
+      "RAC": 72,
       "CON": 97,
       "FRM": 40,
-      "H2H": 40
+      "H2H": 44
      },
      "raw": {
       "avg_quali": 14.7,
@@ -10925,7 +11084,7 @@
      "ovr": 61,
      "tier": "bronze",
      "stats": {
-      "QUA": 51,
+      "QUA": 52,
       "PAC": 40,
       "RAC": 40,
       "CON": 80,
@@ -11170,9 +11329,17 @@
       "dnf": true,
       "status": "Retired",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 18,
+      "grid": 20,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 14,
@@ -11182,19 +11349,19 @@
      "tier": "bronze",
      "stats": {
       "QUA": 41,
-      "PAC": 47,
-      "RAC": 82,
+      "PAC": 46,
+      "RAC": 76,
       "CON": 42,
       "FRM": 40,
-      "H2H": 44
+      "H2H": 46
      },
      "raw": {
       "avg_quali": 20.0,
-      "avg_finish": 15.6,
-      "places_gained": 4.5,
-      "finish_rate": 0.36,
+      "avg_finish": 15.9,
+      "places_gained": 4.2,
+      "finish_rate": 0.39,
       "points_last5": 0.0,
-      "h2h": 0.21
+      "h2h": 0.2
      }
     },
     "career": {
@@ -11209,8 +11376,8 @@
       "H2H": 40
      },
      "raw": {
-      "avg_quali_share": 0.718,
-      "avg_finish_share": 0.552,
+      "avg_quali_share": 0.719,
+      "avg_finish_share": 0.553,
       "places_gained": 2.6,
       "finish_rate": 0.78,
       "h2h": 0.22
@@ -11218,7 +11385,7 @@
      "facts": {
       "first": 2017,
       "seasons": 10,
-      "starts": 213,
+      "starts": 214,
       "wins": 0,
       "podiums": 3,
       "poles": 1,
@@ -11418,12 +11585,20 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 21,
+      "grid": 21,
+      "dnf": true,
+      "status": "Retired",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
-    "dnfs": 11,
+    "dnfs": 12,
     "best": 13,
     "card": {
      "ovr": 60,
@@ -11431,18 +11606,18 @@
      "stats": {
       "QUA": 40,
       "PAC": 40,
-      "RAC": 64,
-      "CON": 60,
+      "RAC": 56,
+      "CON": 56,
       "FRM": 40,
-      "H2H": 56
+      "H2H": 59
      },
      "raw": {
       "avg_quali": 20.3,
       "avg_finish": 17.5,
       "places_gained": 1.3,
-      "finish_rate": 0.5,
+      "finish_rate": 0.48,
       "points_last5": 0.0,
-      "h2h": 0.34
+      "h2h": 0.35
      }
     },
     "career": {
@@ -11454,19 +11629,19 @@
       "RAC": 52,
       "CON": 40,
       "SUC": 51,
-      "H2H": 46
+      "H2H": 47
      },
      "raw": {
-      "avg_quali_share": 0.397,
+      "avg_quali_share": 0.399,
       "avg_finish_share": 0.367,
       "places_gained": 0.4,
-      "finish_rate": 0.85,
+      "finish_rate": 0.84,
       "h2h": 0.29
      },
      "facts": {
       "first": 2013,
       "seasons": 13,
-      "starts": 269,
+      "starts": 270,
       "wins": 10,
       "podiums": 67,
       "poles": 19,
@@ -11668,9 +11843,17 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 19,
+      "grid": 22,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 0.0
      }
     ],
-    "starts": 22,
+    "starts": 23,
     "podiums": 0,
     "poles": 0,
     "dnfs": 6,
@@ -11680,35 +11863,35 @@
      "tier": "bronze",
      "stats": {
       "QUA": 41,
-      "PAC": 45,
-      "RAC": 76,
-      "CON": 80,
+      "PAC": 44,
+      "RAC": 70,
+      "CON": 79,
       "FRM": 40,
       "H2H": 85
      },
      "raw": {
       "avg_quali": 20.2,
-      "avg_finish": 16.3,
+      "avg_finish": 16.5,
       "places_gained": 3.2,
-      "finish_rate": 0.73,
+      "finish_rate": 0.74,
       "points_last5": 0.0,
-      "h2h": 0.66
+      "h2h": 0.65
      }
     },
     "career": {
-     "ovr": 71,
+     "ovr": 70,
      "tier": "silver",
      "stats": {
       "QUA": 64,
-      "PAC": 67,
+      "PAC": 66,
       "RAC": 84,
-      "CON": 66,
+      "CON": 65,
       "SUC": 46,
       "H2H": 57
      },
      "raw": {
-      "avg_quali_share": 0.479,
-      "avg_finish_share": 0.36,
+      "avg_quali_share": 0.481,
+      "avg_finish_share": 0.362,
       "places_gained": 2.4,
       "finish_rate": 0.85,
       "h2h": 0.41
@@ -11716,7 +11899,7 @@
      "facts": {
       "first": 2011,
       "seasons": 15,
-      "starts": 305,
+      "starts": 306,
       "wins": 6,
       "podiums": 39,
       "poles": 3,
@@ -11767,55 +11950,63 @@
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
+     },
+     {
+      "round": 23,
+      "pos": 15,
+      "grid": 18,
+      "dnf": false,
+      "status": "Lapped",
+      "points": 0.0
      }
     ],
-    "starts": 3,
+    "starts": 4,
     "podiums": 0,
     "poles": 0,
     "dnfs": 0,
-    "best": 16,
+    "best": 15,
     "card": {
      "ovr": 63,
      "tier": "bronze",
      "stats": {
       "QUA": 55,
-      "PAC": 41,
+      "PAC": 43,
       "RAC": 40,
-      "CON": 94,
+      "CON": 95,
       "FRM": 40,
       "H2H": 40
      },
      "raw": {
       "avg_quali": 15.8,
-      "avg_finish": 17.3,
-      "places_gained": -2.7,
+      "avg_finish": 16.8,
+      "places_gained": -1.2,
       "finish_rate": 1.0,
       "points_last5": 0.0,
-      "h2h": 0.17
+      "h2h": 0.12
      }
     },
     "career": {
-     "ovr": 69,
+     "ovr": 68,
      "tier": "bronze",
      "stats": {
-      "QUA": 63,
-      "PAC": 55,
-      "RAC": 52,
-      "CON": 79,
+      "QUA": 62,
+      "PAC": 54,
+      "RAC": 53,
+      "CON": 82,
       "SUC": 49,
-      "H2H": 59
+      "H2H": 57
      },
      "raw": {
-      "avg_quali_share": 0.667,
-      "avg_finish_share": 0.778,
-      "places_gained": -2.7,
+      "avg_quali_share": 0.702,
+      "avg_finish_share": 0.75,
+      "places_gained": -1.2,
       "finish_rate": 1.0,
-      "h2h": 0.17
+      "h2h": 0.12
      },
      "facts": {
       "first": 2026,
       "seasons": 1,
-      "starts": 3,
+      "starts": 4,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -11831,15 +12022,15 @@
   "constructors": [
    {
     "pos": 1,
-    "points": 709.0,
+    "points": 734.0,
     "wins": 13,
     "team": "mercedes",
     "name": "Mercedes",
     "nationality": "German",
-    "podiums": 26,
+    "podiums": 27,
     "poles": 14,
     "dnfs": 4,
-    "avg_finish": 3.525,
+    "avg_finish": 3.5476,
     "best": 1,
     "drivers": [
      "antonelli",
@@ -11848,7 +12039,7 @@
    },
    {
     "pos": 2,
-    "points": 531.0,
+    "points": 545.0,
     "wins": 2,
     "team": "ferrari",
     "name": "Ferrari",
@@ -11856,7 +12047,7 @@
     "podiums": 13,
     "poles": 1,
     "dnfs": 4,
-    "avg_finish": 4.525,
+    "avg_finish": 4.619,
     "best": 1,
     "drivers": [
      "hamilton",
@@ -11865,36 +12056,36 @@
    },
    {
     "pos": 3,
-    "points": 456.0,
-    "wins": 4,
-    "team": "red_bull",
-    "name": "Red Bull",
-    "nationality": "Austrian",
-    "podiums": 16,
-    "poles": 3,
-    "dnfs": 6,
-    "avg_finish": 5.1579,
-    "best": 1,
-    "drivers": [
-     "max_verstappen",
-     "hadjar"
-    ]
-   },
-   {
-    "pos": 4,
-    "points": 456.0,
+    "points": 486.0,
     "wins": 3,
     "team": "mclaren",
     "name": "McLaren",
     "nationality": "British",
-    "podiums": 11,
+    "podiums": 12,
     "poles": 4,
     "dnfs": 7,
-    "avg_finish": 5.2162,
+    "avg_finish": 5.1026,
     "best": 1,
     "drivers": [
      "norris",
      "piastri"
+    ]
+   },
+   {
+    "pos": 4,
+    "points": 485.0,
+    "wins": 5,
+    "team": "red_bull",
+    "name": "Red Bull",
+    "nationality": "Austrian",
+    "podiums": 17,
+    "poles": 3,
+    "dnfs": 6,
+    "avg_finish": 5.125,
+    "best": 1,
+    "drivers": [
+     "max_verstappen",
+     "hadjar"
     ]
    },
    {
@@ -11906,8 +12097,8 @@
     "nationality": "Italian",
     "podiums": 0,
     "poles": 0,
-    "dnfs": 5,
-    "avg_finish": 9.5897,
+    "dnfs": 6,
+    "avg_finish": 9.675,
     "best": 5,
     "drivers": [
      "lawson",
@@ -11917,7 +12108,7 @@
    },
    {
     "pos": 6,
-    "points": 87.0,
+    "points": 89.0,
     "wins": 0,
     "team": "alpine",
     "name": "Alpine F1 Team",
@@ -11925,7 +12116,7 @@
     "podiums": 0,
     "poles": 1,
     "dnfs": 5,
-    "avg_finish": 10.8462,
+    "avg_finish": 10.8049,
     "best": 5,
     "drivers": [
      "gasly",
@@ -11934,7 +12125,7 @@
    },
    {
     "pos": 7,
-    "points": 31.0,
+    "points": 32.0,
     "wins": 0,
     "team": "haas",
     "name": "Haas F1 Team",
@@ -11942,7 +12133,7 @@
     "podiums": 0,
     "poles": 0,
     "dnfs": 7,
-    "avg_finish": 13.0811,
+    "avg_finish": 13.0513,
     "best": 5,
     "drivers": [
      "bearman",
@@ -11960,8 +12151,8 @@
     "nationality": "German",
     "podiums": 0,
     "poles": 0,
-    "dnfs": 6,
-    "avg_finish": 11.4474,
+    "dnfs": 7,
+    "avg_finish": 11.4615,
     "best": 8,
     "drivers": [
      "bortoleto",
@@ -11978,7 +12169,7 @@
     "podiums": 0,
     "poles": 0,
     "dnfs": 11,
-    "avg_finish": 14.2727,
+    "avg_finish": 14.3429,
     "best": 8,
     "drivers": [
      "sainz",
@@ -11995,7 +12186,7 @@
     "podiums": 0,
     "poles": 0,
     "dnfs": 23,
-    "avg_finish": 15.0,
+    "avg_finish": 15.1739,
     "best": 8,
     "drivers": [
      "alonso",
@@ -12011,8 +12202,8 @@
     "nationality": "American",
     "podiums": 0,
     "poles": 0,
-    "dnfs": 17,
-    "avg_finish": 16.8148,
+    "dnfs": 18,
+    "avg_finish": 16.8929,
     "best": 13,
     "drivers": [
      "bottas",
@@ -12058,41 +12249,41 @@
     }
    },
    "2026": {
-    "races": 22,
+    "races": 23,
     "model": {
-     "winner_correct": 0.6818,
-     "podium_overlap": 0.6364,
-     "exact_podium": 0.0455,
-     "spearman": 0.705,
-     "mae_pos": 3.3512
+     "winner_correct": 0.6522,
+     "podium_overlap": 0.6377,
+     "exact_podium": 0.0435,
+     "spearman": 0.7098,
+     "mae_pos": 3.3281
     },
     "grid": {
-     "winner_correct": 0.6818,
-     "podium_overlap": 0.6061,
-     "exact_podium": 0.0455,
-     "spearman": 0.6441,
-     "mae_pos": 3.5702
+     "winner_correct": 0.6522,
+     "podium_overlap": 0.5942,
+     "exact_podium": 0.0435,
+     "spearman": 0.6514,
+     "mae_pos": 3.5336
     }
    }
   },
   "calibration": [
    {
     "bin": "0–10%",
-    "predicted": 0.0088,
-    "actual": 0.0065,
-    "n": 1226
+    "predicted": 0.0089,
+    "actual": 0.0064,
+    "n": 1245
    },
    {
     "bin": "10–25%",
-    "predicted": 0.1634,
-    "actual": 0.1402,
-    "n": 107
+    "predicted": 0.164,
+    "actual": 0.1468,
+    "n": 109
    },
    {
     "bin": "25–50%",
-    "predicted": 0.3427,
-    "actual": 0.4022,
-    "n": 92
+    "predicted": 0.343,
+    "actual": 0.3978,
+    "n": 93
    },
    {
     "bin": "50–75%",
@@ -12111,52 +12302,52 @@
    {
     "feature": "quali_pos",
     "label": "Qualifying position",
-    "value": 0.4724
+    "value": 0.4737
    },
    {
     "feature": "grid",
     "label": "Starting grid slot",
-    "value": 0.1969
+    "value": 0.2187
    },
    {
     "feature": "drv_avg_points_5",
     "label": "Driver points (last 5)",
-    "value": 0.0672
+    "value": 0.0743
    },
    {
     "feature": "quali_gap_pct",
     "label": "Gap to pole (%)",
-    "value": 0.0588
+    "value": 0.0436
    },
    {
     "feature": "con_points_5",
     "label": "Team points (last 5)",
-    "value": 0.0444
+    "value": 0.0389
    },
    {
     "feature": "con_avg_quali_5",
     "label": "Team quali pace (last 5)",
-    "value": 0.0252
+    "value": 0.0224
    },
    {
     "feature": "con_season_avg_finish",
     "label": "Team season avg finish",
-    "value": 0.0229
+    "value": 0.0221
    },
    {
     "feature": "drv_circuit_avg_finish",
     "label": "Track history",
-    "value": 0.0183
+    "value": 0.0174
    },
    {
     "feature": "drv_champ_rank",
     "label": "Championship position",
-    "value": 0.0135
+    "value": 0.0139
    },
    {
-    "feature": "drv_avg_gain_5",
-    "label": "Places gained on Sunday",
-    "value": 0.0123
+    "feature": "con_avg_finish_5",
+    "label": "Team avg finish (last 5)",
+    "value": 0.0128
    }
   ]
  }
