@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:52+00:00",
+ "generated_at": "2026-12-23T06:05+00:00",
  "season": 2026,
  "next_round": null,
  "races": [
@@ -1297,7 +1297,7 @@
      "team": "mercedes",
      "grid": 1,
      "win": 0.661,
-     "podium": 0.8478,
+     "podium": 0.848,
      "actual": 1
     },
     {
@@ -1308,7 +1308,7 @@
      "team": "ferrari",
      "grid": 3,
      "win": 0.1124,
-     "podium": 0.5599,
+     "podium": 0.56,
      "actual": 2
     },
     {
@@ -1319,7 +1319,7 @@
      "team": "red_bull",
      "grid": 2,
      "win": 0.0944,
-     "podium": 0.3706,
+     "podium": 0.3707,
      "actual": 22
     },
     {
@@ -1330,7 +1330,7 @@
      "team": "ferrari",
      "grid": 4,
      "win": 0.0699,
-     "podium": 0.4697,
+     "podium": 0.4698,
      "actual": 17
     },
     {
@@ -1341,7 +1341,7 @@
      "team": "mercedes",
      "grid": 6,
      "win": 0.0433,
-     "podium": 0.3841,
+     "podium": 0.3842,
      "actual": 12
     },
     {
@@ -1478,17 +1478,6 @@
     },
     {
      "pred": 18,
-     "driver": "bortoleto",
-     "name": "Gabriel Bortoleto",
-     "code": "BOR",
-     "team": "audi",
-     "grid": 16,
-     "win": 0.0,
-     "podium": 0.0007,
-     "actual": 11
-    },
-    {
-     "pred": 19,
      "driver": "perez",
      "name": "Sergio Pérez",
      "code": "PER",
@@ -1499,18 +1488,18 @@
      "actual": 15
     },
     {
-     "pred": 20,
-     "driver": "stroll",
-     "name": "Lance Stroll",
-     "code": "STR",
-     "team": "aston_martin",
-     "grid": 22,
+     "pred": 19,
+     "driver": "bortoleto",
+     "name": "Gabriel Bortoleto",
+     "code": "BOR",
+     "team": "audi",
+     "grid": 23,
      "win": 0.0,
-     "podium": 0.0,
-     "actual": 18
+     "podium": 0.0001,
+     "actual": 11
     },
     {
-     "pred": 21,
+     "pred": 20,
      "driver": "bottas",
      "name": "Valtteri Bottas",
      "code": "BOT",
@@ -1519,6 +1508,17 @@
      "win": 0.0,
      "podium": 0.0001,
      "actual": 21
+    },
+    {
+     "pred": 21,
+     "driver": "stroll",
+     "name": "Lance Stroll",
+     "code": "STR",
+     "team": "aston_martin",
+     "grid": 22,
+     "win": 0.0,
+     "podium": 0.0,
+     "actual": 18
     },
     {
      "pred": 22,
@@ -1546,6 +1546,17 @@
    "rows": [
     {
      "pred": 1,
+     "driver": "antonelli",
+     "name": "Andrea Kimi Antonelli",
+     "code": "ANT",
+     "team": "mercedes",
+     "grid": 3,
+     "win": 0.5604,
+     "podium": 0.7819,
+     "actual": 16
+    },
+    {
+     "pred": 2,
      "driver": "hamilton",
      "name": "Lewis Hamilton",
      "code": "HAM",
@@ -1556,17 +1567,6 @@
      "actual": 1
     },
     {
-     "pred": 2,
-     "driver": "antonelli",
-     "name": "Andrea Kimi Antonelli",
-     "code": "ANT",
-     "team": "mercedes",
-     "grid": 3,
-     "win": 0.5604,
-     "podium": 0.7818,
-     "actual": 16
-    },
-    {
      "pred": 3,
      "driver": "russell",
      "name": "George Russell",
@@ -1574,7 +1574,7 @@
      "team": "mercedes",
      "grid": 1,
      "win": 0.1627,
-     "podium": 0.6573,
+     "podium": 0.6571,
      "actual": 2
     },
     {
@@ -1596,7 +1596,7 @@
      "team": "red_bull",
      "grid": 5,
      "win": 0.0163,
-     "podium": 0.174,
+     "podium": 0.1741,
      "actual": 4
     },
     {
@@ -1607,7 +1607,7 @@
      "team": "mclaren",
      "grid": 7,
      "win": 0.0097,
-     "podium": 0.1445,
+     "podium": 0.1446,
      "actual": 5
     },
     {
@@ -1711,17 +1711,6 @@
     },
     {
      "pred": 16,
-     "driver": "sainz",
-     "name": "Carlos Sainz",
-     "code": "SAI",
-     "team": "williams",
-     "grid": 16,
-     "win": 0.0,
-     "podium": 0.001,
-     "actual": 12
-    },
-    {
-     "pred": 17,
      "driver": "ocon",
      "name": "Esteban Ocon",
      "code": "OCO",
@@ -1730,6 +1719,17 @@
      "win": 0.0,
      "podium": 0.0007,
      "actual": 13
+    },
+    {
+     "pred": 17,
+     "driver": "sainz",
+     "name": "Carlos Sainz",
+     "code": "SAI",
+     "team": "williams",
+     "grid": 16,
+     "win": 0.0,
+     "podium": 0.001,
+     "actual": 12
     },
     {
      "pred": 18,
@@ -1744,6 +1744,17 @@
     },
     {
      "pred": 19,
+     "driver": "stroll",
+     "name": "Lance Stroll",
+     "code": "STR",
+     "team": "aston_martin",
+     "grid": 21,
+     "win": 0.0,
+     "podium": 0.0001,
+     "actual": 22
+    },
+    {
+     "pred": 20,
      "driver": "perez",
      "name": "Sergio Pérez",
      "code": "PER",
@@ -1754,7 +1765,7 @@
      "actual": 14
     },
     {
-     "pred": 20,
+     "pred": 21,
      "driver": "bottas",
      "name": "Valtteri Bottas",
      "code": "BOT",
@@ -1763,17 +1774,6 @@
      "win": 0.0,
      "podium": 0.0001,
      "actual": 21
-    },
-    {
-     "pred": 21,
-     "driver": "stroll",
-     "name": "Lance Stroll",
-     "code": "STR",
-     "team": "aston_martin",
-     "grid": 21,
-     "win": 0.0,
-     "podium": 0.0001,
-     "actual": 22
     },
     {
      "pred": 22,
@@ -1812,17 +1812,6 @@
     },
     {
      "pred": 2,
-     "driver": "antonelli",
-     "name": "Andrea Kimi Antonelli",
-     "code": "ANT",
-     "team": "mercedes",
-     "grid": 4,
-     "win": 0.3181,
-     "podium": 0.5702,
-     "actual": 3
-    },
-    {
-     "pred": 3,
      "driver": "leclerc",
      "name": "Charles Leclerc",
      "code": "LEC",
@@ -1833,7 +1822,7 @@
      "actual": 8
     },
     {
-     "pred": 4,
+     "pred": 3,
      "driver": "hamilton",
      "name": "Lewis Hamilton",
      "code": "HAM",
@@ -1842,6 +1831,17 @@
      "win": 0.2915,
      "podium": 0.5169,
      "actual": 5
+    },
+    {
+     "pred": 4,
+     "driver": "antonelli",
+     "name": "Andrea Kimi Antonelli",
+     "code": "ANT",
+     "team": "mercedes",
+     "grid": 4,
+     "win": 0.3181,
+     "podium": 0.5702,
+     "actual": 3
     },
     {
      "pred": 5,
@@ -2021,17 +2021,6 @@
     },
     {
      "pred": 21,
-     "driver": "alonso",
-     "name": "Fernando Alonso",
-     "code": "ALO",
-     "team": "aston_martin",
-     "grid": 21,
-     "win": 0.0,
-     "podium": 0.0,
-     "actual": 18
-    },
-    {
-     "pred": 22,
      "driver": "stroll",
      "name": "Lance Stroll",
      "code": "STR",
@@ -2040,6 +2029,17 @@
      "win": 0.0,
      "podium": 0.0,
      "actual": 19
+    },
+    {
+     "pred": 22,
+     "driver": "alonso",
+     "name": "Fernando Alonso",
+     "code": "ALO",
+     "team": "aston_martin",
+     "grid": 21,
+     "win": 0.0,
+     "podium": 0.0,
+     "actual": 18
     }
    ]
   },
@@ -2061,8 +2061,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 1,
-     "win": 0.5456,
-     "podium": 0.7816,
+     "win": 0.5444,
+     "podium": 0.7819,
      "actual": 15
     },
     {
@@ -2072,8 +2072,8 @@
      "code": "HAM",
      "team": "ferrari",
      "grid": 3,
-     "win": 0.2587,
-     "podium": 0.5446,
+     "win": 0.2584,
+     "podium": 0.5448,
      "actual": 3
     },
     {
@@ -2083,8 +2083,8 @@
      "code": "LEC",
      "team": "ferrari",
      "grid": 2,
-     "win": 0.0582,
-     "podium": 0.4381,
+     "win": 0.0588,
+     "podium": 0.4376,
      "actual": 1
     },
     {
@@ -2094,8 +2094,8 @@
      "code": "RUS",
      "team": "mercedes",
      "grid": 4,
-     "win": 0.0839,
-     "podium": 0.4216,
+     "win": 0.0844,
+     "podium": 0.4214,
      "actual": 2
     },
     {
@@ -2105,8 +2105,8 @@
      "code": "HAD",
      "team": "red_bull",
      "grid": 5,
-     "win": 0.0178,
-     "podium": 0.2566,
+     "win": 0.0179,
+     "podium": 0.2567,
      "actual": 5
     },
     {
@@ -2117,7 +2117,7 @@
      "team": "red_bull",
      "grid": 7,
      "win": 0.0144,
-     "podium": 0.172,
+     "podium": 0.1721,
      "actual": 20
     },
     {
@@ -2128,7 +2128,7 @@
      "team": "mclaren",
      "grid": 6,
      "win": 0.0104,
-     "podium": 0.1924,
+     "podium": 0.1925,
      "actual": 4
     },
     {
@@ -2150,7 +2150,7 @@
      "team": "rb",
      "grid": 9,
      "win": 0.0015,
-     "podium": 0.026,
+     "podium": 0.0259,
      "actual": 7
     },
     {
@@ -2161,7 +2161,7 @@
      "team": "rb",
      "grid": 10,
      "win": 0.0015,
-     "podium": 0.0232,
+     "podium": 0.0231,
      "actual": 6
     },
     {
@@ -2172,7 +2172,7 @@
      "team": "audi",
      "grid": 11,
      "win": 0.0005,
-     "podium": 0.0081,
+     "podium": 0.008,
      "actual": 8
     },
     {
@@ -2254,17 +2254,6 @@
     },
     {
      "pred": 19,
-     "driver": "alonso",
-     "name": "Fernando Alonso",
-     "code": "ALO",
-     "team": "aston_martin",
-     "grid": 21,
-     "win": 0.0,
-     "podium": 0.0,
-     "actual": 18
-    },
-    {
-     "pred": 20,
      "driver": "perez",
      "name": "Sergio Pérez",
      "code": "PER",
@@ -2273,6 +2262,17 @@
      "win": 0.0,
      "podium": 0.0001,
      "actual": 14
+    },
+    {
+     "pred": 20,
+     "driver": "alonso",
+     "name": "Fernando Alonso",
+     "code": "ALO",
+     "team": "aston_martin",
+     "grid": 23,
+     "win": 0.0,
+     "podium": 0.0,
+     "actual": 18
     },
     {
      "pred": 21,
@@ -2316,8 +2316,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 1,
-     "win": 0.4467,
-     "podium": 0.7052,
+     "win": 0.4466,
+     "podium": 0.7053,
      "actual": 1
     },
     {
@@ -2328,7 +2328,7 @@
      "team": "red_bull",
      "grid": 2,
      "win": 0.1111,
-     "podium": 0.5392,
+     "podium": 0.5391,
      "actual": 3
     },
     {
@@ -2339,7 +2339,7 @@
      "team": "mercedes",
      "grid": 3,
      "win": 0.1648,
-     "podium": 0.4882,
+     "podium": 0.4883,
      "actual": 22
     },
     {
@@ -2360,23 +2360,12 @@
      "code": "HAM",
      "team": "ferrari",
      "grid": 5,
-     "win": 0.1843,
+     "win": 0.1844,
      "podium": 0.4655,
      "actual": 4
     },
     {
      "pred": 6,
-     "driver": "piastri",
-     "name": "Oscar Piastri",
-     "code": "PIA",
-     "team": "mclaren",
-     "grid": 6,
-     "win": 0.0187,
-     "podium": 0.1735,
-     "actual": 5
-    },
-    {
-     "pred": 7,
      "driver": "norris",
      "name": "Lando Norris",
      "code": "NOR",
@@ -2385,6 +2374,17 @@
      "win": 0.0012,
      "podium": 0.0319,
      "actual": 7
+    },
+    {
+     "pred": 7,
+     "driver": "piastri",
+     "name": "Oscar Piastri",
+     "code": "PIA",
+     "team": "mclaren",
+     "grid": 6,
+     "win": 0.0187,
+     "podium": 0.1735,
+     "actual": 5
     },
     {
      "pred": 8,
@@ -2421,17 +2421,6 @@
     },
     {
      "pred": 11,
-     "driver": "gasly",
-     "name": "Pierre Gasly",
-     "code": "GAS",
-     "team": "alpine",
-     "grid": 10,
-     "win": 0.0011,
-     "podium": 0.0192,
-     "actual": 11
-    },
-    {
-     "pred": 12,
      "driver": "hadjar",
      "name": "Isack Hadjar",
      "code": "HAD",
@@ -2440,6 +2429,17 @@
      "win": 0.0001,
      "podium": 0.0027,
      "actual": 6
+    },
+    {
+     "pred": 12,
+     "driver": "gasly",
+     "name": "Pierre Gasly",
+     "code": "GAS",
+     "team": "alpine",
+     "grid": 10,
+     "win": 0.0011,
+     "podium": 0.0192,
+     "actual": 11
     },
     {
      "pred": 13,
@@ -2572,7 +2572,7 @@
      "team": "ferrari",
      "grid": 5,
      "win": 0.2934,
-     "podium": 0.46,
+     "podium": 0.4602,
      "actual": 5
     },
     {
@@ -2583,7 +2583,7 @@
      "team": "ferrari",
      "grid": 2,
      "win": 0.2011,
-     "podium": 0.5483,
+     "podium": 0.5482,
      "actual": 4
     },
     {
@@ -2594,7 +2594,7 @@
      "team": "mclaren",
      "grid": 1,
      "win": 0.2272,
-     "podium": 0.6054,
+     "podium": 0.6053,
      "actual": 1
     },
     {
@@ -2616,7 +2616,7 @@
      "team": "mclaren",
      "grid": 3,
      "win": 0.0977,
-     "podium": 0.3947,
+     "podium": 0.3946,
      "actual": 20
     },
     {
@@ -2626,8 +2626,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 7,
-     "win": 0.0619,
-     "podium": 0.2231,
+     "win": 0.062,
+     "podium": 0.2233,
      "actual": 3
     },
     {
@@ -2649,7 +2649,7 @@
      "team": "red_bull",
      "grid": 8,
      "win": 0.0137,
-     "podium": 0.1188,
+     "podium": 0.1189,
      "actual": 6
     },
     {
@@ -2660,7 +2660,7 @@
      "team": "rb",
      "grid": 9,
      "win": 0.0032,
-     "podium": 0.0388,
+     "podium": 0.0387,
      "actual": 10
     },
     {
@@ -2827,7 +2827,7 @@
      "team": "mclaren",
      "grid": 1,
      "win": 0.3163,
-     "podium": 0.6366,
+     "podium": 0.6367,
      "actual": 1
     },
     {
@@ -2838,7 +2838,7 @@
      "team": "mercedes",
      "grid": 2,
      "win": 0.2679,
-     "podium": 0.553,
+     "podium": 0.5532,
      "actual": 3
     },
     {
@@ -2849,7 +2849,7 @@
      "team": "mercedes",
      "grid": 3,
      "win": 0.1689,
-     "podium": 0.4284,
+     "podium": 0.4285,
      "actual": 2
     },
     {
@@ -2871,7 +2871,7 @@
      "team": "mclaren",
      "grid": 4,
      "win": 0.0544,
-     "podium": 0.321,
+     "podium": 0.3209,
      "actual": 6
     },
     {
@@ -2882,7 +2882,7 @@
      "team": "ferrari",
      "grid": 6,
      "win": 0.0396,
-     "podium": 0.3037,
+     "podium": 0.3035,
      "actual": 5
     },
     {
@@ -2904,7 +2904,7 @@
      "team": "red_bull",
      "grid": 8,
      "win": 0.0058,
-     "podium": 0.0827,
+     "podium": 0.0826,
      "actual": 7
     },
     {
@@ -2915,7 +2915,7 @@
      "team": "rb",
      "grid": 10,
      "win": 0.0012,
-     "podium": 0.0215,
+     "podium": 0.0214,
      "actual": 12
     },
     {
@@ -2948,7 +2948,7 @@
      "team": "rb",
      "grid": 12,
      "win": 0.0003,
-     "podium": 0.0066,
+     "podium": 0.0065,
      "actual": 11
     },
     {
@@ -3082,7 +3082,7 @@
      "team": "mercedes",
      "grid": 2,
      "win": 0.3355,
-     "podium": 0.6565,
+     "podium": 0.6564,
      "actual": 2
     },
     {
@@ -3092,8 +3092,8 @@
      "code": "LEC",
      "team": "ferrari",
      "grid": 3,
-     "win": 0.24,
-     "podium": 0.6333,
+     "win": 0.2399,
+     "podium": 0.6332,
      "actual": 22
     },
     {
@@ -3104,7 +3104,7 @@
      "team": "alpine",
      "grid": 1,
      "win": 0.1148,
-     "podium": 0.2993,
+     "podium": 0.2996,
      "actual": 7
     },
     {
@@ -3148,7 +3148,7 @@
      "team": "mclaren",
      "grid": 8,
      "win": 0.0356,
-     "podium": 0.2384,
+     "podium": 0.2383,
      "actual": 4
     },
     {
@@ -3170,7 +3170,7 @@
      "team": "mercedes",
      "grid": 19,
      "win": 0.0006,
-     "podium": 0.0134,
+     "podium": 0.0133,
      "actual": 1
     },
     {
@@ -3181,7 +3181,7 @@
      "team": "rb",
      "grid": 9,
      "win": 0.0037,
-     "podium": 0.0428,
+     "podium": 0.0427,
      "actual": 8
     },
     {
@@ -3203,7 +3203,7 @@
      "team": "audi",
      "grid": 12,
      "win": 0.0004,
-     "podium": 0.0113,
+     "podium": 0.0112,
      "actual": 12
     },
     {
@@ -3236,7 +3236,7 @@
      "team": "rb",
      "grid": 15,
      "win": 0.0001,
-     "podium": 0.0022,
+     "podium": 0.0021,
      "actual": 10
     },
     {
@@ -3336,7 +3336,7 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 2,
-     "win": 0.3333,
+     "win": 0.3334,
      "podium": 0.6094,
      "actual": 1
     },
@@ -3518,17 +3518,6 @@
     },
     {
      "pred": 18,
-     "driver": "alonso",
-     "name": "Fernando Alonso",
-     "code": "ALO",
-     "team": "aston_martin",
-     "grid": 17,
-     "win": 0.0,
-     "podium": 0.0002,
-     "actual": 17
-    },
-    {
-     "pred": 19,
      "driver": "stroll",
      "name": "Lance Stroll",
      "code": "STR",
@@ -3537,6 +3526,17 @@
      "win": 0.0,
      "podium": 0.0005,
      "actual": 21
+    },
+    {
+     "pred": 19,
+     "driver": "alonso",
+     "name": "Fernando Alonso",
+     "code": "ALO",
+     "team": "aston_martin",
+     "grid": 17,
+     "win": 0.0,
+     "podium": 0.0002,
+     "actual": 17
     },
     {
      "pred": 20,
@@ -3624,7 +3624,7 @@
      "code": "NOR",
      "team": "mclaren",
      "grid": 5,
-     "win": 0.1179,
+     "win": 0.118,
      "podium": 0.4606,
      "actual": 19
     },
@@ -3868,8 +3868,8 @@
      "code": "HAM",
      "team": "ferrari",
      "grid": 2,
-     "win": 0.1239,
-     "podium": 0.3881,
+     "win": 0.1238,
+     "podium": 0.3882,
      "actual": 3
     },
     {
@@ -3901,7 +3901,7 @@
      "code": "NOR",
      "team": "mclaren",
      "grid": 5,
-     "win": 0.0809,
+     "win": 0.081,
      "podium": 0.3466,
      "actual": 9
     },
@@ -4102,7 +4102,7 @@
      "team": "red_bull",
      "grid": 1,
      "win": 0.3618,
-     "podium": 0.7388,
+     "podium": 0.7389,
      "actual": 1
     },
     {
@@ -4112,8 +4112,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 4,
-     "win": 0.2861,
-     "podium": 0.6628,
+     "win": 0.2862,
+     "podium": 0.6626,
      "actual": 3
     },
     {
@@ -4124,7 +4124,7 @@
      "team": "ferrari",
      "grid": 2,
      "win": 0.148,
-     "podium": 0.5324,
+     "podium": 0.5325,
      "actual": 2
     },
     {
@@ -4156,8 +4156,8 @@
      "code": "PIA",
      "team": "mclaren",
      "grid": 6,
-     "win": 0.0201,
-     "podium": 0.1706,
+     "win": 0.0202,
+     "podium": 0.1707,
      "actual": 5
     },
     {
@@ -4356,8 +4356,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 1,
-     "win": 0.4235,
-     "podium": 0.7017,
+     "win": 0.4234,
+     "podium": 0.7021,
      "actual": 1
     },
     {
@@ -4368,7 +4368,7 @@
      "team": "red_bull",
      "grid": 2,
      "win": 0.3144,
-     "podium": 0.7004,
+     "podium": 0.7006,
      "actual": 3
     },
     {
@@ -4379,7 +4379,7 @@
      "team": "red_bull",
      "grid": 3,
      "win": 0.0847,
-     "podium": 0.4061,
+     "podium": 0.4055,
      "actual": 6
     },
     {
@@ -4390,7 +4390,7 @@
      "team": "ferrari",
      "grid": 4,
      "win": 0.0789,
-     "podium": 0.3522,
+     "podium": 0.3524,
      "actual": 2
     },
     {
@@ -4412,7 +4412,7 @@
      "team": "mercedes",
      "grid": 6,
      "win": 0.0403,
-     "podium": 0.329,
+     "podium": 0.3289,
      "actual": 8
     },
     {
@@ -4434,7 +4434,7 @@
      "team": "mclaren",
      "grid": 7,
      "win": 0.008,
-     "podium": 0.1028,
+     "podium": 0.1027,
      "actual": 7
     },
     {
@@ -4456,7 +4456,7 @@
      "team": "alpine",
      "grid": 10,
      "win": 0.0009,
-     "podium": 0.0129,
+     "podium": 0.013,
      "actual": 10
     },
     {
@@ -4494,17 +4494,6 @@
     },
     {
      "pred": 14,
-     "driver": "alonso",
-     "name": "Fernando Alonso",
-     "code": "ALO",
-     "team": "aston_martin",
-     "grid": 12,
-     "win": 0.0001,
-     "podium": 0.0028,
-     "actual": 16
-    },
-    {
-     "pred": 15,
      "driver": "colapinto",
      "name": "Franco Colapinto",
      "code": "COL",
@@ -4513,6 +4502,17 @@
      "win": 0.0,
      "podium": 0.0006,
      "actual": 21
+    },
+    {
+     "pred": 15,
+     "driver": "alonso",
+     "name": "Fernando Alonso",
+     "code": "ALO",
+     "team": "aston_martin",
+     "grid": 12,
+     "win": 0.0001,
+     "podium": 0.0028,
+     "actual": 16
     },
     {
      "pred": 16,
@@ -4611,8 +4611,8 @@
      "code": "HAM",
      "team": "ferrari",
      "grid": 1,
-     "win": 0.1947,
-     "podium": 0.5228,
+     "win": 0.1946,
+     "podium": 0.5231,
      "actual": 2
     },
     {
@@ -4622,7 +4622,7 @@
      "code": "VER",
      "team": "red_bull",
      "grid": 5,
-     "win": 0.1823,
+     "win": 0.1824,
      "podium": 0.5513,
      "actual": 1
     },
@@ -4634,7 +4634,7 @@
      "team": "mercedes",
      "grid": 2,
      "win": 0.1334,
-     "podium": 0.494,
+     "podium": 0.4943,
      "actual": 6
     },
     {
@@ -4644,8 +4644,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 4,
-     "win": 0.2405,
-     "podium": 0.4991,
+     "win": 0.2406,
+     "podium": 0.4983,
      "actual": 3
     },
     {
@@ -4656,7 +4656,7 @@
      "team": "ferrari",
      "grid": 3,
      "win": 0.1897,
-     "podium": 0.5042,
+     "podium": 0.5041,
      "actual": 4
     },
     {
@@ -4678,7 +4678,7 @@
      "team": "red_bull",
      "grid": 7,
      "win": 0.0224,
-     "podium": 0.1651,
+     "podium": 0.1655,
      "actual": 9
     },
     {
@@ -4878,7 +4878,7 @@
      "team": "mclaren",
      "grid": 1,
      "win": 0.225,
-     "podium": 0.6685,
+     "podium": 0.6683,
      "actual": 1
     },
     {
@@ -4889,7 +4889,7 @@
      "team": "mercedes",
      "grid": 7,
      "win": 0.1336,
-     "podium": 0.4354,
+     "podium": 0.4359,
      "actual": 4
     },
     {
@@ -4900,7 +4900,7 @@
      "team": "rb",
      "grid": 3,
      "win": 0.1577,
-     "podium": 0.3575,
+     "podium": 0.3574,
      "actual": 7
     },
     {
@@ -4910,7 +4910,7 @@
      "code": "HAD",
      "team": "red_bull",
      "grid": 5,
-     "win": 0.1361,
+     "win": 0.1362,
      "podium": 0.4576,
      "actual": 3
     },
@@ -4933,7 +4933,7 @@
      "team": "audi",
      "grid": 4,
      "win": 0.0098,
-     "podium": 0.0696,
+     "podium": 0.0695,
      "actual": 10
     },
     {
@@ -4944,7 +4944,7 @@
      "team": "haas",
      "grid": 6,
      "win": 0.0012,
-     "podium": 0.0317,
+     "podium": 0.0316,
      "actual": 17
     },
     {
@@ -4971,17 +4971,6 @@
     },
     {
      "pred": 11,
-     "driver": "max_verstappen",
-     "name": "Max Verstappen",
-     "code": "VER",
-     "team": "red_bull",
-     "grid": 21,
-     "win": 0.0,
-     "podium": 0.0019,
-     "actual": 2
-    },
-    {
-     "pred": 12,
      "driver": "albon",
      "name": "Alexander Albon",
      "code": "ALB",
@@ -4990,6 +4979,17 @@
      "win": 0.0005,
      "podium": 0.0138,
      "actual": 15
+    },
+    {
+     "pred": 12,
+     "driver": "max_verstappen",
+     "name": "Max Verstappen",
+     "code": "VER",
+     "team": "red_bull",
+     "grid": 21,
+     "win": 0.0,
+     "podium": 0.0019,
+     "actual": 2
     },
     {
      "pred": 13,
@@ -5004,17 +5004,6 @@
     },
     {
      "pred": 14,
-     "driver": "gasly",
-     "name": "Pierre Gasly",
-     "code": "GAS",
-     "team": "alpine",
-     "grid": 15,
-     "win": 0.0004,
-     "podium": 0.0031,
-     "actual": 14
-    },
-    {
-     "pred": 15,
      "driver": "colapinto",
      "name": "Franco Colapinto",
      "code": "COL",
@@ -5023,6 +5012,17 @@
      "win": 0.0006,
      "podium": 0.007,
      "actual": 13
+    },
+    {
+     "pred": 15,
+     "driver": "gasly",
+     "name": "Pierre Gasly",
+     "code": "GAS",
+     "team": "alpine",
+     "grid": 15,
+     "win": 0.0004,
+     "podium": 0.0031,
+     "actual": 14
     },
     {
      "pred": 16,
@@ -5037,17 +5037,6 @@
     },
     {
      "pred": 17,
-     "driver": "stroll",
-     "name": "Lance Stroll",
-     "code": "STR",
-     "team": "aston_martin",
-     "grid": 16,
-     "win": 0.0002,
-     "podium": 0.0044,
-     "actual": 21
-    },
-    {
-     "pred": 18,
      "driver": "bottas",
      "name": "Valtteri Bottas",
      "code": "BOT",
@@ -5056,6 +5045,17 @@
      "win": 0.0001,
      "podium": 0.0026,
      "actual": 22
+    },
+    {
+     "pred": 18,
+     "driver": "stroll",
+     "name": "Lance Stroll",
+     "code": "STR",
+     "team": "aston_martin",
+     "grid": 16,
+     "win": 0.0002,
+     "podium": 0.0044,
+     "actual": 21
     },
     {
      "pred": 19,
@@ -5121,8 +5121,8 @@
      "code": "VER",
      "team": "red_bull",
      "grid": 1,
-     "win": 0.555,
-     "podium": 0.8796,
+     "win": 0.558,
+     "podium": 0.8969,
      "actual": 1
     },
     {
@@ -5132,8 +5132,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 6,
-     "win": 0.1669,
-     "podium": 0.4478,
+     "win": 0.1678,
+     "podium": 0.4566,
      "actual": 4
     },
     {
@@ -5143,8 +5143,8 @@
      "code": "NOR",
      "team": "mclaren",
      "grid": 3,
-     "win": 0.1281,
-     "podium": 0.5207,
+     "win": 0.1288,
+     "podium": 0.5309,
      "actual": 2
     },
     {
@@ -5154,8 +5154,8 @@
      "code": "RUS",
      "team": "mercedes",
      "grid": 2,
-     "win": 0.081,
-     "podium": 0.4264,
+     "win": 0.0814,
+     "podium": 0.4347,
      "actual": 9
     },
     {
@@ -5165,8 +5165,8 @@
      "code": "HAD",
      "team": "red_bull",
      "grid": 4,
-     "win": 0.0411,
-     "podium": 0.3216,
+     "win": 0.0414,
+     "podium": 0.3279,
      "actual": 15
     },
     {
@@ -5176,8 +5176,8 @@
      "code": "LEC",
      "team": "ferrari",
      "grid": 10,
-     "win": 0.0069,
-     "podium": 0.1248,
+     "win": 0.007,
+     "podium": 0.1273,
      "actual": 10
     },
     {
@@ -5188,7 +5188,7 @@
      "team": "rb",
      "grid": 5,
      "win": 0.0076,
-     "podium": 0.0813,
+     "podium": 0.0828,
      "actual": 20
     },
     {
@@ -5199,63 +5199,63 @@
      "team": "ferrari",
      "grid": 11,
      "win": 0.003,
-     "podium": 0.0746,
+     "podium": 0.076,
      "actual": 7
     },
     {
      "pred": 9,
-     "driver": "lawson",
-     "name": "Liam Lawson",
-     "code": "LAW",
-     "team": "rb",
-     "grid": 7,
-     "win": 0.0055,
-     "podium": 0.0585,
-     "actual": 14
-    },
-    {
-     "pred": 10,
      "driver": "gasly",
      "name": "Pierre Gasly",
      "code": "GAS",
      "team": "alpine",
      "grid": 8,
      "win": 0.0029,
-     "podium": 0.0221,
+     "podium": 0.0225,
      "actual": 5
     },
     {
-     "pred": 11,
+     "pred": 10,
      "driver": "piastri",
      "name": "Oscar Piastri",
      "code": "PIA",
      "team": "mclaren",
      "grid": 17,
      "win": 0.0004,
-     "podium": 0.0092,
+     "podium": 0.0094,
      "actual": 3
     },
     {
-     "pred": 12,
+     "pred": 11,
      "driver": "colapinto",
      "name": "Franco Colapinto",
      "code": "COL",
      "team": "alpine",
      "grid": 9,
      "win": 0.001,
-     "podium": 0.0178,
+     "podium": 0.0181,
      "actual": 6
     },
     {
-     "pred": 13,
+     "pred": 12,
      "driver": "hulkenberg",
      "name": "Nico Hülkenberg",
      "code": "HUL",
      "team": "audi",
      "grid": 12,
      "win": 0.0003,
-     "podium": 0.0057,
+     "podium": 0.0058,
      "actual": 11
+    },
+    {
+     "pred": 13,
+     "driver": "lawson",
+     "name": "Liam Lawson",
+     "code": "LAW",
+     "team": "rb",
+     "grid": 23,
+     "win": 0.0,
+     "podium": 0.0007,
+     "actual": 14
     },
     {
      "pred": 14,
@@ -5265,7 +5265,7 @@
      "team": "audi",
      "grid": 13,
      "win": 0.0001,
-     "podium": 0.0038,
+     "podium": 0.0039,
      "actual": 12
     },
     {
@@ -5276,7 +5276,7 @@
      "team": "williams",
      "grid": 14,
      "win": 0.0001,
-     "podium": 0.0029,
+     "podium": 0.003,
      "actual": 22
     },
     {
@@ -5292,17 +5292,6 @@
     },
     {
      "pred": 17,
-     "driver": "sainz",
-     "name": "Carlos Sainz",
-     "code": "SAI",
-     "team": "williams",
-     "grid": 20,
-     "win": 0.0,
-     "podium": 0.0004,
-     "actual": 8
-    },
-    {
-     "pred": 18,
      "driver": "alonso",
      "name": "Fernando Alonso",
      "code": "ALO",
@@ -5313,7 +5302,7 @@
      "actual": 19
     },
     {
-     "pred": 19,
+     "pred": 18,
      "driver": "bearman",
      "name": "Oliver Bearman",
      "code": "BEA",
@@ -5324,7 +5313,7 @@
      "actual": 13
     },
     {
-     "pred": 20,
+     "pred": 19,
      "driver": "perez",
      "name": "Sergio Pérez",
      "code": "PER",
@@ -5333,6 +5322,17 @@
      "win": 0.0,
      "podium": 0.0004,
      "actual": 21
+    },
+    {
+     "pred": 20,
+     "driver": "sainz",
+     "name": "Carlos Sainz",
+     "code": "SAI",
+     "team": "williams",
+     "grid": 20,
+     "win": 0.0,
+     "podium": 0.0004,
+     "actual": 8
     },
     {
      "pred": 21,
@@ -5377,7 +5377,7 @@
      "team": "mercedes",
      "grid": 2,
      "win": 0.3921,
-     "podium": 0.6384,
+     "podium": 0.6382,
      "actual": 1
     },
     {
@@ -5387,8 +5387,8 @@
      "code": "VER",
      "team": "red_bull",
      "grid": 6,
-     "win": 0.1493,
-     "podium": 0.5183,
+     "win": 0.1494,
+     "podium": 0.518,
      "actual": 4
     },
     {
@@ -5399,7 +5399,7 @@
      "team": "mclaren",
      "grid": 3,
      "win": 0.1826,
-     "podium": 0.5599,
+     "podium": 0.5597,
      "actual": 5
     },
     {
@@ -5409,8 +5409,8 @@
      "code": "RUS",
      "team": "mercedes",
      "grid": 1,
-     "win": 0.184,
-     "podium": 0.5177,
+     "win": 0.1839,
+     "podium": 0.5176,
      "actual": 2
     },
     {
@@ -5420,8 +5420,8 @@
      "code": "PIA",
      "team": "mclaren",
      "grid": 4,
-     "win": 0.0515,
-     "podium": 0.2869,
+     "win": 0.0514,
+     "podium": 0.2871,
      "actual": 3
     },
     {
@@ -5432,7 +5432,7 @@
      "team": "ferrari",
      "grid": 7,
      "win": 0.01,
-     "podium": 0.1542,
+     "podium": 0.1543,
      "actual": 7
     },
     {
@@ -5443,7 +5443,7 @@
      "team": "red_bull",
      "grid": 5,
      "win": 0.0245,
-     "podium": 0.1877,
+     "podium": 0.1879,
      "actual": 8
     },
     {
@@ -5454,7 +5454,7 @@
      "team": "ferrari",
      "grid": 9,
      "win": 0.0034,
-     "podium": 0.0783,
+     "podium": 0.0784,
      "actual": 6
     },
     {
@@ -5465,7 +5465,7 @@
      "team": "rb",
      "grid": 8,
      "win": 0.001,
-     "podium": 0.0217,
+     "podium": 0.0218,
      "actual": 22
     },
     {
@@ -5476,7 +5476,7 @@
      "team": "rb",
      "grid": 10,
      "win": 0.001,
-     "podium": 0.0139,
+     "podium": 0.014,
      "actual": 9
     },
     {
@@ -5591,17 +5591,6 @@
     },
     {
      "pred": 21,
-     "driver": "perez",
-     "name": "Sergio Pérez",
-     "code": "PER",
-     "team": "cadillac",
-     "grid": 22,
-     "win": 0.0,
-     "podium": 0.0,
-     "actual": 18
-    },
-    {
-     "pred": 22,
      "driver": "stroll",
      "name": "Lance Stroll",
      "code": "STR",
@@ -5610,6 +5599,17 @@
      "win": 0.0,
      "podium": 0.0002,
      "actual": 21
+    },
+    {
+     "pred": 22,
+     "driver": "perez",
+     "name": "Sergio Pérez",
+     "code": "PER",
+     "team": "cadillac",
+     "grid": 22,
+     "win": 0.0,
+     "podium": 0.0,
+     "actual": 18
     }
    ]
   },
@@ -5631,8 +5631,8 @@
      "code": "ANT",
      "team": "mercedes",
      "grid": 2,
-     "win": 0.3643,
-     "podium": 0.62,
+     "win": 0.3642,
+     "podium": 0.6199,
      "actual": 3
     },
     {
@@ -5642,8 +5642,8 @@
      "code": "VER",
      "team": "red_bull",
      "grid": 4,
-     "win": 0.2445,
-     "podium": 0.523,
+     "win": 0.2446,
+     "podium": 0.5229,
      "actual": 1
     },
     {
@@ -5654,7 +5654,7 @@
      "team": "red_bull",
      "grid": 1,
      "win": 0.1514,
-     "podium": 0.4476,
+     "podium": 0.4477,
      "actual": 8
     },
     {
@@ -5675,7 +5675,7 @@
      "code": "HAM",
      "team": "ferrari",
      "grid": 6,
-     "win": 0.034,
+     "win": 0.0341,
      "podium": 0.2316,
      "actual": 6
     },
@@ -5686,8 +5686,8 @@
      "code": "NOR",
      "team": "mclaren",
      "grid": 7,
-     "win": 0.0466,
-     "podium": 0.2893,
+     "win": 0.0467,
+     "podium": 0.2892,
      "actual": 5
     },
     {
@@ -5698,7 +5698,7 @@
      "team": "mclaren",
      "grid": 5,
      "win": 0.0488,
-     "podium": 0.2666,
+     "podium": 0.2667,
      "actual": 2
     },
     {
@@ -5846,17 +5846,6 @@
     },
     {
      "pred": 21,
-     "driver": "perez",
-     "name": "Sergio Pérez",
-     "code": "PER",
-     "team": "cadillac",
-     "grid": 22,
-     "win": 0.0,
-     "podium": 0.0001,
-     "actual": 19
-    },
-    {
-     "pred": 22,
      "driver": "stroll",
      "name": "Lance Stroll",
      "code": "STR",
@@ -5865,6 +5854,17 @@
      "win": 0.0,
      "podium": 0.0003,
      "actual": 18
+    },
+    {
+     "pred": 22,
+     "driver": "perez",
+     "name": "Sergio Pérez",
+     "code": "PER",
+     "team": "cadillac",
+     "grid": 22,
+     "win": 0.0,
+     "podium": 0.0001,
+     "actual": 19
     }
    ]
   }
@@ -5943,7 +5943,7 @@
    "country": "Spain",
    "winner": "HAM",
    "winner_team": "ferrari",
-   "model_winner": true,
+   "model_winner": false,
    "grid_winner": false,
    "model_podium": 2,
    "grid_podium": 2
@@ -5956,7 +5956,7 @@
    "winner_team": "mercedes",
    "model_winner": true,
    "grid_winner": true,
-   "model_podium": 2,
+   "model_podium": 1,
    "grid_podium": 1
   },
   {
@@ -8409,7 +8409,7 @@
      {
       "round": 21,
       "pos": 14,
-      "grid": 7,
+      "grid": 23,
       "dnf": false,
       "status": "Finished",
       "points": 0.0
@@ -8437,12 +8437,12 @@
     "dnfs": 1,
     "best": 5,
     "card": {
-     "ovr": 77,
+     "ovr": 78,
      "tier": "silver",
      "stats": {
       "QUA": 72,
       "PAC": 73,
-      "RAC": 70,
+      "RAC": 74,
       "CON": 82,
       "FRM": 48,
       "H2H": 79
@@ -8450,7 +8450,7 @@
      "raw": {
       "avg_quali": 10.7,
       "avg_finish": 8.9,
-      "places_gained": 1.7,
+      "places_gained": 2.5,
       "finish_rate": 0.96,
       "points_last5": 2.8,
       "h2h": 0.59
@@ -8462,7 +8462,7 @@
      "stats": {
       "QUA": 58,
       "PAC": 53,
-      "RAC": 52,
+      "RAC": 54,
       "CON": 78,
       "SUC": 42,
       "H2H": 58
@@ -8470,7 +8470,7 @@
      "raw": {
       "avg_quali_share": 0.558,
       "avg_finish_share": 0.486,
-      "places_gained": 0.9,
+      "places_gained": 1.2,
       "finish_rate": 0.88,
       "h2h": 0.41
      },
@@ -8975,7 +8975,7 @@
      "stats": {
       "QUA": 66,
       "PAC": 59,
-      "RAC": 62,
+      "RAC": 63,
       "CON": 81,
       "SUC": 45,
       "H2H": 60
@@ -9566,7 +9566,7 @@
      {
       "round": 6,
       "pos": 11,
-      "grid": 16,
+      "grid": 23,
       "dnf": false,
       "status": "Finished",
       "points": 0.0
@@ -9719,7 +9719,7 @@
      "stats": {
       "QUA": 63,
       "PAC": 62,
-      "RAC": 63,
+      "RAC": 64,
       "CON": 77,
       "FRM": 43,
       "H2H": 66
@@ -9727,7 +9727,7 @@
      "raw": {
       "avg_quali": 13.4,
       "avg_finish": 11.8,
-      "places_gained": 1.4,
+      "places_gained": 1.7,
       "finish_rate": 0.87,
       "points_last5": 1.0,
       "h2h": 0.43
@@ -9739,7 +9739,7 @@
      "stats": {
       "QUA": 53,
       "PAC": 45,
-      "RAC": 47,
+      "RAC": 48,
       "CON": 74,
       "SUC": 43,
       "H2H": 62
@@ -9747,7 +9747,7 @@
      "raw": {
       "avg_quali_share": 0.638,
       "avg_finish_share": 0.58,
-      "places_gained": 0.9,
+      "places_gained": 1.1,
       "finish_rate": 0.83,
       "h2h": 0.46
      },
@@ -10582,7 +10582,7 @@
      {
       "round": 9,
       "pos": 18,
-      "grid": 21,
+      "grid": 23,
       "dnf": false,
       "status": "Lapped",
       "points": 0.0
@@ -10711,7 +10711,7 @@
      "stats": {
       "QUA": 47,
       "PAC": 51,
-      "RAC": 69,
+      "RAC": 70,
       "CON": 40,
       "FRM": 40,
       "H2H": 97
@@ -10719,7 +10719,7 @@
      "raw": {
       "avg_quali": 18.2,
       "avg_finish": 14.7,
-      "places_gained": 2.8,
+      "places_gained": 2.9,
       "finish_rate": 0.61,
       "points_last5": 0.0,
       "h2h": 0.8
@@ -12251,17 +12251,17 @@
    "2026": {
     "races": 23,
     "model": {
-     "winner_correct": 0.6522,
-     "podium_overlap": 0.6377,
+     "winner_correct": 0.6087,
+     "podium_overlap": 0.6232,
      "exact_podium": 0.0435,
-     "spearman": 0.7099,
-     "mae_pos": 3.3202
+     "spearman": 0.7072,
+     "mae_pos": 3.3399
     },
     "grid": {
      "winner_correct": 0.6522,
      "podium_overlap": 0.5942,
      "exact_podium": 0.0435,
-     "spearman": 0.6516,
+     "spearman": 0.6513,
      "mae_pos": 3.5296
     }
    }
@@ -12281,13 +12281,13 @@
    },
    {
     "bin": "25–50%",
-    "predicted": 0.3436,
+    "predicted": 0.3435,
     "actual": 0.3978,
     "n": 93
    },
    {
     "bin": "50–75%",
-    "predicted": 0.5869,
+    "predicted": 0.5871,
     "actual": 0.5625,
     "n": 16
    },
@@ -12302,52 +12302,52 @@
    {
     "feature": "quali_pos",
     "label": "Qualifying position",
-    "value": 0.4699
+    "value": 0.458
    },
    {
     "feature": "grid",
     "label": "Starting grid slot",
-    "value": 0.1905
-   },
-   {
-    "feature": "quali_gap_pct",
-    "label": "Gap to pole (%)",
-    "value": 0.0719
-   },
-   {
-    "feature": "con_points_5",
-    "label": "Team points (last 5)",
-    "value": 0.0555
+    "value": 0.2066
    },
    {
     "feature": "drv_avg_points_5",
     "label": "Driver points (last 5)",
-    "value": 0.0533
+    "value": 0.0788
+   },
+   {
+    "feature": "quali_gap_pct",
+    "label": "Gap to pole (%)",
+    "value": 0.0693
+   },
+   {
+    "feature": "con_points_5",
+    "label": "Team points (last 5)",
+    "value": 0.0392
    },
    {
     "feature": "con_avg_quali_5",
     "label": "Team quali pace (last 5)",
-    "value": 0.0277
+    "value": 0.0243
    },
    {
     "feature": "con_season_avg_finish",
     "label": "Team season avg finish",
-    "value": 0.0236
+    "value": 0.0188
    },
    {
     "feature": "drv_circuit_avg_finish",
     "label": "Track history",
-    "value": 0.0178
+    "value": 0.0179
    },
    {
-    "feature": "drv_season_points",
-    "label": "Driver season points",
-    "value": 0.0122
+    "feature": "drv_avg_gain_5",
+    "label": "Places gained on Sunday",
+    "value": 0.0124
    },
    {
-    "feature": "con_avg_finish_5",
-    "label": "Team avg finish (last 5)",
-    "value": 0.0122
+    "feature": "drv_champ_rank",
+    "label": "Championship position",
+    "value": 0.0118
    }
   ]
  }
